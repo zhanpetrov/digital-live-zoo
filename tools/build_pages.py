@@ -531,6 +531,17 @@ def build(fetch_dates=False):
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     jsave("slugs.json", {c["id"]: s for s, c in live.items()}, compact=True)
     jsave("data/cams.json", store)
+    # what the MCP server for AI apps reads (tools/live-worker/mcp.js), most watched first. No viewer counts in here:
+    # YouTube's API policy does not allow handing them on.
+    places = (jload("data/geo.json", {}) or {}).get("places", {})
+    rows = []
+    for s in sorted(live, key=lambda s: (by_w(s), s)):
+        c, e, g = live[s], ents[s], places.get(s) or {}
+        rows.append({"s": s, "id": c["id"], "n": c["n"], "p": c["p"], "k": c.get("k", ""), "c": c["c"], "ty": c["ty"], "tz": c["tz"], "ch": c["ch"],
+                     "a": e.get("animals", []), "sp": e.get("species", []),
+                     **({"note": e["note"]} if e.get("note_ok") and e.get("note") else {}),
+                     **({"g": [g["lat"], g["lon"]] + ([g["in"]] if g.get("in") else [])} if "lat" in g else {})})
+    jsave("data/mcp-index.json", {"v": 1, "updated": catalog.get("updated"), "cams": rows}, compact=True)
     jsave("data/pages.json", new_state)
 
     orphans = [p for p, v in new_state.items() if v["index"] and p.startswith("/live/") and not any(

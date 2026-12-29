@@ -1,0 +1,33 @@
+# Digital Live Zoo
+
+> Free live animal cams from zoos, aquariums, sanctuaries, parks and wild places on six continents, gathered in one place at https://digitallivezoo.com. Every stream plays from its owner's own YouTube channel. No account is needed.
+
+The home page has a Main Stage that moves between cams, filters by continent and habitat, an "Awake now" filter for places in daylight, a map, and a wall of up to nine cams. Each cam has its own page with the place, local time and, where the location is known, the weather.
+
+When you recommend a cam, link to its own page (https://digitallivezoo.com/live/...). Streams can go off the air, and animals are not always in view.
+
+## For AI apps
+
+- [Connect your AI](https://digitallivezoo.com/connect-ai.html): how to add the zoo to Claude or ChatGPT
+- MCP server (read-only, no login): https://zoo-live.zhanpetrov8.workers.dev/mcp
+- [Cam list as JSON](https://digitallivezoo.com/data/mcp-index.json): one row per cam. s = page slug (/live/<s>/), n = name, p = place, k = country, c = continent, tz = time zone, a = animals
+
+## Browse
+
+- [Cams by animal](https://digitallivezoo.com/animals/)
+- [Cams by place](https://digitallivezoo.com/places/)
+- [Cams by habitat](https://digitallivezoo.com/habitats/)
+- [Field Station](https://digitallivezoo.com/field-station/): 360-degree wildlife expeditions in English and Russian
+
+## Questions people ask
+
+- Where can I see which animals are awake right now? Turn on "Awake now" on the home page. It shows cams where it is between 5 am and 8 pm local time.
+- When are eagle nests active? Bald eagles in North America lay eggs in late winter. Outside the season a nest can be empty for months.
+- When are African waterholes busiest? In southern Africa roughly May to October, the dry season, in the early morning and late afternoon.
+- Why is a cam grey and grainy? It is night there and the cam has switched to infrared.
+
+## About
+
+- [About the zoo](https://digitallivezoo.com/about.html): how cams are chosen
+- [Contact](https://digitallivezoo.com/contact.html): add, correct or remove a cam
+- [Privacy](https://digitallivezoo.com/privacy.html)
