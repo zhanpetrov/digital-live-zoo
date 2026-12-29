@@ -26,6 +26,8 @@
 // Answers are cached for 60 seconds, so PostHog sees at most one round of queries a minute
 // however many people have the page open.
 
+import { mcp } from "./mcp.js";   // POST /mcp: the zoo for AI apps
+
 const GEO_URL = "https://digitallivezoo.com/data/geo.json";
 const MET_URL = "https://api.met.no/weatherapi/locationforecast/2.0/compact";
 const UA = "DigitalLiveZoo/1.0 (+https://digitallivezoo.com)";   // MET Norway requires a User-Agent that identifies the site
@@ -83,6 +85,8 @@ function cors(req) {
 
 export default {
   async fetch(req, env, ctx) {
+    if (new URL(req.url).pathname === "/mcp")
+      return mcp(req, env, () => this.fetch(new Request(new URL("/", req.url)), env, ctx).then(r => r.ok ? r.json() : null).catch(() => null));
     if (req.method === "OPTIONS") return new Response(null, { headers: cors(req) });
     if (req.method !== "GET") return new Response("Method not allowed", { status: 405 });
     const path = new URL(req.url).pathname;

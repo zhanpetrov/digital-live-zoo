@@ -14,7 +14,8 @@ on one cam still count as "here now".
 1. **PostHog key.** PostHog → Settings → Personal API keys → Create key.
    Scope: **Query: Read** only, project "Digital Live Zoo". Copy the key.
 2. **Worker.** Cloudflare dashboard (free account) → Workers & Pages → Create → "Hello World" worker,
-   name it `zoo-live` → Deploy → Edit code → replace everything with `worker.js` → Deploy.
+   name it `zoo-live` → Deploy. Then put the code on it with Wrangler (see "Zoo Chat"); the code is two files now,
+   so pasting `worker.js` into the dashboard editor no longer works.
 3. **Secret.** The worker → Settings → Variables and secrets → Add → type **Secret**,
    name `POSTHOG_API_KEY`, value = the key from step 1 → Deploy.
 4. Open the worker URL (`https://zoo-live.<account>.workers.dev`). It should show JSON like
@@ -49,6 +50,19 @@ One public room (`GET /chat`, WebSocket), held by the Durable Object class `Chat
   `cd tools/live-worker && npx wrangler deploy`. `wrangler.toml` keeps the cron and the `WX` KV binding and has `keep_vars = true`.
 - Local test: `npx wrangler dev` (uses `.dev.vars` with Cloudflare's always-pass Turnstile test secret) and open the site
   from `http://localhost:8791`; `assets/chat.js` then talks to `ws://127.0.0.1:8787/chat` with the test site key.
+
+## The zoo for AI apps (MCP)
+
+`POST /mcp` (`mcp.js`) lets Claude, ChatGPT and other AI apps look things up: `find_cams`, `awake_now`, `whats_happening`,
+`cam_weather`, `popular_now`, `surprise_me`. Read-only, no login. People find the address and the steps on `/connect-ai.html`.
+
+- Reads `data/mcp-index.json` (written by `tools/build_pages.py`), `activity.json` and the weather in `WX`. **Merge the branch to
+  `main` first and check that https://digitallivezoo.com/data/mcp-index.json opens, then deploy the Worker.**
+- YouTube viewer counts and activity scores are left out on purpose (YouTube API policy). Keep it that way.
+- Speaks MCP 2026-07-28 and the older versions that start with `initialize`.
+- Off switch: variable `MCP_OFF` = `1` on the Worker. It shares the account's daily request limit with the visitor widget,
+  weather and chat, so use it if an AI app ever floods the zoo.
+- Tests: `node --test tools/live-worker/mcp.test.mjs`
 
 ## Privacy
 

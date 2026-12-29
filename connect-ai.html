@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connect your AI · Digital Live Zoo</title>
+<meta name="description" content="Add Digital Live Zoo to Claude or ChatGPT and ask for live animal cams: which places are awake, where animals were just seen, and the weather there.">
+<link rel="canonical" href="https://digitallivezoo.com/connect-ai.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#0b120e;--panel:#121d17;--line:#24362b;--fg:#e7eee4;--muted:#93a598;--sign:#f2c230;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Figtree",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 16px 64px}
+a{color:var(--sign)}
+.back{font-weight:600;font-size:14px;color:var(--muted)}
+h1{font-family:"Big Shoulders Stencil Display","Arial Narrow",Impact,sans-serif;font-weight:800;font-size:clamp(40px,8vw,64px);line-height:.95;text-transform:uppercase;color:var(--sign);margin:18px 0 6px}
+h2{font-size:18px;margin:30px 0 6px}
+p,li{color:var(--fg);max-width:68ch}
+ul,ol{padding-left:20px}
+.upd{color:var(--muted);font-size:14px;margin:0}
+.addr{display:flex;gap:8px;margin:12px 0 6px}
+.addr code{flex:1;min-width:0;overflow-x:auto;white-space:nowrap;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:11px 12px;font:15px/1.4 ui-monospace,Menlo,Consolas,monospace}
+button{font:600 15px/1.2 "Figtree",system-ui,sans-serif;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:11px 14px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--sign)}
+button:focus-visible,a:focus-visible,.addr code:focus-visible{outline:2px solid var(--sign);outline-offset:2px}
+.main{background:var(--sign);border-color:var(--sign);color:#0b120e}
+.tries{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#out{min-height:24px}
+#out ul{list-style:none;padding:0;margin:0}
+#out li{border-top:1px solid var(--line);padding:10px 0}
+#out small{display:block;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Back to the zoo</a>
+  <h1>Connect your AI</h1>
+  <p>Add the zoo to Claude or ChatGPT, then ask for animals in your own words. Your AI looks through our live cams and gives you links to watch.</p>
+
+  <div class="addr"><code id="addr" tabindex="0">https://zoo-live.zhanpetrov8.workers.dev/mcp</code><button class="main" id="copy" type="button">Copy</button></div>
+  <p class="upd">This is the zoo’s MCP address. It is free, needs no login, and can only look things up.</p>
+
+  <h2>Claude</h2>
+  <ol>
+    <li>Open <b>Customize</b>, then <b>Connectors</b>.</li>
+    <li>Choose <b>Add custom connector</b>.</li>
+    <li>Name it Digital Live Zoo, paste the address and add it.</li>
+  </ol>
+  <p>The free plan allows one custom connector. On a Team or Enterprise plan, an owner has to add it.</p>
+
+  <h2>ChatGPT</h2>
+  <ol>
+    <li>On the web, open <a href="https://chatgpt.com/plugins" target="_blank" rel="noopener">chatgpt.com/plugins</a>.</li>
+    <li>Press the plus button and choose <b>Add custom MCP server</b>. If it isn’t there, turn on <b>Developer mode</b> in your ChatGPT security settings first.</li>
+    <li>Name it Digital Live Zoo, paste the address and choose no authentication.</li>
+  </ol>
+  <p>Not every ChatGPT plan has this, and in a workspace an admin may need to allow it. Menus in both apps change from time to time.</p>
+
+  <h2>Things to ask</h2>
+  <ul>
+    <li>Find me live penguin cams in Africa.</li>
+    <li>Where in the world is it daytime right now? Show me birds.</li>
+    <li>Which cams had animals in the picture at the last look?</li>
+    <li>What’s the weather at the Stony Point penguin colony?</li>
+    <li>Surprise me with a cam.</li>
+  </ul>
+
+  <h2>Try it here</h2>
+  <p>These buttons ask the same address your AI would use.</p>
+  <div class="tries">
+    <button type="button" data-tool="whats_happening">Animals in view</button>
+    <button type="button" data-tool="awake_now">Awake now</button>
+    <button type="button" data-tool="popular_now">Popular today</button>
+    <button type="button" data-tool="surprise_me">Surprise me</button>
+  </div>
+  <div id="out" aria-live="polite"></div>
+
+  <h2>Good to know</h2>
+  <p>Your AI can’t see the video. “Animals in view” comes from an automatic check of a recent still picture and is sometimes wrong, so open the cam to see for yourself. We don’t store what your AI asks us or who is asking. The <a href="privacy.html">privacy page</a> has more.</p>
+  <p class="upd" style="margin-top:36px"><a href="./">Watch the zoo</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a></p>
+</main>
+<script>
+(() => {
+  const url = document.getElementById("addr").textContent, out = document.getElementById("out"), copy = document.getElementById("copy");
+  copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(url); copy.textContent = "Copied"; }
+    catch (e) { getSelection().selectAllChildren(document.getElementById("addr")); copy.textContent = "Press copy"; }
+    setTimeout(() => { copy.textContent = "Copy"; }, 2000);
+  });
+  const el = (tag, text) => { const n = document.createElement(tag); if (text) n.textContent = text; return n; };
+  let turn = 0;
+  document.querySelector(".tries").addEventListener("click", async e => {
+    const name = e.target.dataset.tool;
+    if (!name) return;
+    const mine = ++turn, V = "2026-07-28", M = "io.modelcontextprotocol/";
+    out.replaceChildren(el("p", "Asking the zoo…"));
+    try {
+      const r = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json, text/event-stream", "MCP-Protocol-Version": V, "Mcp-Method": "tools/call", "Mcp-Name": name },
+        body: JSON.stringify({ jsonrpc: "2.0", id: mine, method: "tools/call", params: { name, arguments: {}, _meta: { [M + "protocolVersion"]: V, [M + "clientCapabilities"]: {} } } }),
+      });
+      const res = (await r.json()).result;
+      if (mine !== turn) return;
+      if (res.isError) throw new Error();
+      const d = res.structuredContent;
+      if (!d.cams.length) return out.replaceChildren(el("p", d.note));
+      const ul = el("ul");
+      for (const c of d.cams) {
+        const li = el("li"), a = el("a", c.name);
+        a.href = "/live/" + encodeURIComponent(c.id) + "/";
+        li.append(a, el("small", [c.place, c.local_time + " there", c.seen_at_last_look && "Last look: " + c.seen_at_last_look].filter(Boolean).join(" · ")));
+        ul.append(li);
+      }
+      out.replaceChildren(ul);
+    } catch (err) {
+      if (mine === turn) out.replaceChildren(el("p", "The zoo didn’t answer. Try again in a minute."));
+    }
+  });
+})();
+</script>
+</body>
+</html>
