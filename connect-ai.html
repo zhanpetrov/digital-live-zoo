@@ -42,6 +42,7 @@ button:focus-visible,a:focus-visible,.addr code:focus-visible{outline:2px solid 
 
   <div class="addr"><code id="addr" tabindex="0">https://zoo-live.zhanpetrov8.workers.dev/mcp</code><button class="main" id="copy" type="button">Copy</button></div>
   <p class="upd">This is the zoo’s MCP address. It is free, needs no login, and can only look things up.</p>
+  <p id="soon" hidden><b>Opening soon.</b> The address isn’t answering yet, so please try again later. The cams on the site work as usual.</p>
 
   <h2>Claude</h2>
   <ol>
@@ -68,6 +69,7 @@ button:focus-visible,a:focus-visible,.addr code:focus-visible{outline:2px solid 
     <li>Surprise me with a cam.</li>
   </ul>
 
+  <section id="try" hidden>
   <h2>Try it here</h2>
   <p>These buttons ask the same address your AI would use.</p>
   <div class="tries">
@@ -77,6 +79,7 @@ button:focus-visible,a:focus-visible,.addr code:focus-visible{outline:2px solid 
     <button type="button" data-tool="surprise_me">Surprise me</button>
   </div>
   <div id="out" aria-live="polite"></div>
+  </section>
 
   <h2>Good to know</h2>
   <p>Your AI can’t see the video. “Animals in view” comes from an automatic check of a recent still picture and is sometimes wrong, so open the cam to see for yourself. We don’t store what your AI asks us or who is asking. The <a href="privacy.html">privacy page</a> has more.</p>
@@ -91,6 +94,13 @@ button:focus-visible,a:focus-visible,.addr code:focus-visible{outline:2px solid 
     setTimeout(() => { copy.textContent = "Copy"; }, 2000);
   });
   const el = (tag, text) => { const n = document.createElement(tag); if (text) n.textContent = text; return n; };
+  // the buttons show only when the address answers
+  fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json, text/event-stream", "MCP-Protocol-Version": "2026-07-28", "Mcp-Method": "server/discover" },
+    body: JSON.stringify({ jsonrpc: "2.0", id: 0, method: "server/discover", params: { _meta: { "io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {} } } }),
+  }).then(r => { if (!r.ok) throw new Error(); document.getElementById("try").hidden = false; })
+    .catch(() => { document.getElementById("soon").hidden = false; });
   let turn = 0;
   document.querySelector(".tries").addEventListener("click", async e => {
     const name = e.target.dataset.tool;
