@@ -78,13 +78,18 @@ def build(head, foot, esc, cam_slugs):
     exps = [x for x in data.get("expeditions", []) if x.get("open", True)]
     out = []
 
-    def alt_links(en_path, ru_path):
-        return (f'<link rel="alternate" hreflang="en" href="https://digitallivezoo.com{en_path}">'
-                f'<link rel="alternate" hreflang="ru" href="https://digitallivezoo.com{ru_path}">'
-                f'<link rel="alternate" hreflang="x-default" href="https://digitallivezoo.com{en_path}">')
+    SITE = "https://digitallivezoo.com"
+    OG_FS = f"{SITE}/assets/og-field-station.jpg"
+    LOGO = f"{SITE}/assets/icon-512.png"
 
-    def page_head(lang, title, desc, path, en_path, ru_path, image=None):
-        h = head(title, desc, path, "index, follow", og_image=image)
+    def alt_links(en_path, ru_path):
+        return (f'<link rel="alternate" hreflang="en" href="{SITE}{en_path}">'
+                f'<link rel="alternate" hreflang="ru" href="{SITE}{ru_path}">'
+                f'<link rel="alternate" hreflang="x-default" href="{SITE}{en_path}">')
+
+    def page_head(lang, title, desc, path, en_path, ru_path, image=None, indexable=True, jsonld=None):
+        robots = "index, follow, max-image-preview:large" if indexable else "noindex, follow"
+        h = head(title, desc, path, robots, og_image=image or OG_FS, jsonld=jsonld)
         h = h.replace('<html lang="en">', f'<html lang="{lang}">', 1)
         return h.replace("</head>", alt_links(en_path, ru_path) + "</head>", 1)
 
@@ -102,7 +107,7 @@ def build(head, foot, esc, cam_slugs):
             name, place = pick(x["name"], lang), pick(x["place"], lang)
             reg = regions.get(x.get("region"), {})
             blurb_pro, blurb_kid = prose(pick(x.get("blurb"), lang, "pro")), prose(pick(x.get("blurb"), lang, "junior"))
-            image = "https://digitallivezoo.com/field-station/" + x["img"] if x.get("img") else None
+            image = f"{SITE}/field-station/" + x["img"] if x.get("img") else None
             start = f"/field-station/?exp={xid}" + ("&lang=ru" if lang == "ru" else "")
             b = [f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/field-station/">{t["station"]}</a> <i>›</i> '
                  f'<a href="/field-station/e/{suffix}">{t["all"]}</a> <i>›</i> <span aria-current="page">{esc(name)}</span></nav>',
@@ -172,9 +177,38 @@ def build(head, foot, esc, cam_slugs):
                      f'{T["ru" if lang == "en" else "en"]["lang_name"]}</a></p>')
             title = f"{name} · {t['station']} · Digital Live Zoo"
             desc = (blurb_pro or f"{name}, {place}")[:155]
+            indexable = words >= 150
+            crumb_ld = {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": t["station"], "item": f"{SITE}/field-station/"},
+                    {"@type": "ListItem", "position": 2, "name": t["all"], "item": f"{SITE}/field-station/e/{suffix}"},
+                    {"@type": "ListItem", "position": 3, "name": name},
+                ],
+            }
+            place_obj = {"@type": "Place", "name": place}
+            if x.get("lat") is not None and x.get("lon") is not None:
+                place_obj["geo"] = {"@type": "GeoCoordinates", "latitude": x["lat"], "longitude": x["lon"]}
+            article_ld = {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": name,
+                "description": desc,
+                "inLanguage": lang,
+                "image": image or OG_FS,
+                "mainEntityOfPage": f"{SITE}{path}",
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Digital Live Zoo",
+                    "url": f"{SITE}/",
+                    "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
+                },
+                "contentLocation": place_obj,
+            }
             core = "\n".join(b)
-            html = page_head(lang, title, desc, path, en_path, ru_path, image) + top + '<main class="wrap">' + core + "</main>" + foot()
-            out.append((path, html, words >= 150, core))     # thin pages stay out of the sitemap
+            html = page_head(lang, title, desc, path, en_path, ru_path, image or OG_FS, indexable=indexable, jsonld=[crumb_ld, article_ld]) + top + '<main class="wrap">' + core + "</main>" + foot()
+            out.append((path, html, indexable, core))     # thin pages stay out of the sitemap
         # ---- the index of all expeditions, by region
         path = f"/field-station/e/{suffix}"
         groups = []
@@ -185,9 +219,35 @@ def build(head, foot, esc, cam_slugs):
             links = "".join(f'<li><a href="/field-station/e/{x["id"]}/{suffix}">{esc(pick(x["name"], lang))}</a> — {esc(pick(x["place"], lang))}</li>'
                             for x in mine)
             groups.append(f'<section><h2>{esc(reg.get(lang, reg.get("en", rid)))} ({len(mine)})</h2><ul>{links}</ul></section>')
+        idx_crumb_ld = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": t["station"], "item": f"{SITE}/field-station/"},
+                {"@type": "ListItem", "position": 2, "name": t["all"]},
+            ],
+        }
+        idx_col_ld = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": t["index_h1"],
+            "description": t["index_intro"][:155],
+            "url": f"{SITE}{path}",
+            "inLanguage": lang,
+            "isPartOf": {"@id": f"{SITE}/#website"},
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": len(exps),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i, "url": f'{SITE}/field-station/e/{x["id"]}/{suffix}', "name": pick(x["name"], lang)}
+                    for i, x in enumerate(exps, 1)
+                ],
+            },
+        }
         core = (f'<h1>{t["index_h1"]}</h1><p class="intro">{t["index_intro"]}</p>'
                 f'<p class="more"><a href="/field-station/{"?lang=ru" if lang == "ru" else ""}"><b>{t["station"]} →</b></a></p>' + "".join(groups))
-        html = (page_head(lang, f"{t['index_h1']} · Digital Live Zoo", t["index_intro"][:155], path, "/field-station/e/", "/field-station/e/ru/")
+        html = (page_head(lang, f"{t['index_h1']} · Digital Live Zoo", t["index_intro"][:155], path, "/field-station/e/", "/field-station/e/ru/",
+                          image=OG_FS, indexable=True, jsonld=[idx_crumb_ld, idx_col_ld])
                 + top + '<main class="wrap">' + core + "</main>" + foot())
         out.append((path, html, True, core))
     return out

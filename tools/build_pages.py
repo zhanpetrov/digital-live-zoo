@@ -16,20 +16,24 @@ the owner restarts the stream; the page URL never does. Output:
 A cam page is indexable only when its note is approved (note_ok) and the cam is live; an animal hub
 only when its intro is approved (intro_ok). Everything else is built with noindex, follow.
 """
-import datetime, hashlib, html, json, os, re, shutil, sys, unicodedata, urllib.parse, urllib.request
-
+import concurrent.futures, datetime, hashlib, html, json, os, re, shutil, struct, sys, unicodedata, urllib.parse, urllib.request
+from xml.sax.saxutils import escape as xml_esc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from taxonomy import ANIMALS, HABITATS, CONTINENTS, guess_animals, one  # noqa: E402
 
 SITE = "https://digitallivezoo.com"
 BRAND = "Digital Live Zoo"
+DEFAULT_OG = f"{SITE}/assets/og-default.jpg"
 HUB_MIN = 3
 INDEX_PLACES = False      # Phase 2
 INDEX_HABITATS = False    # Phase 2
 OFFLINE_NOINDEX_DAYS = 30
 COUNTRY_NAMES = {"USA": "United States", "UK": "United Kingdom", "DR Congo": "DR Congo"}
 GENERATED_DIRS = ["live", "animals", "places", "habitats", "sitemaps", "field-station/e"]
+HD_VARIANTS = ("maxresdefault_live", "hq720_live")
+FALLBACK_VARIANT = "hqdefault_live"
+_SOF_MARKERS = {0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF}
 
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -156,6 +160,7 @@ def posthog_snippet():
 
 def head(title, desc, path, robots, og_image=None, og_type="website", jsonld=None):
     url = SITE + path
+    img = og_image or DEFAULT_OG
     parts = [
         "<!doctype html>", '<html lang="en">', "<head>", '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">',
@@ -163,15 +168,20 @@ def head(title, desc, path, robots, og_image=None, og_type="website", jsonld=Non
         f'<meta name="description" content="{esc(desc)}">',
         f'<link rel="canonical" href="{esc(url)}">',
         f'<meta name="robots" content="{robots}">',
+        '<meta name="theme-color" content="#0b120e">',
+        '<link rel="icon" href="/favicon.ico" sizes="any">',
+        '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
+        '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">',
         f'<meta property="og:site_name" content="{BRAND}">',
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(desc)}">',
         f'<meta property="og:type" content="{og_type}">',
         f'<meta property="og:url" content="{esc(url)}">',
-    ]
-    if og_image:
-        parts += [f'<meta property="og:image" content="{esc(og_image)}">', '<meta name="twitter:card" content="summary_large_image">']
-    parts += [
+        f'<meta property="og:image" content="{esc(img)}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{esc(title)}">',
+        f'<meta name="twitter:description" content="{esc(desc)}">',
+        f'<meta name="twitter:image" content="{esc(img)}">',
         '<link rel="preconnect" href="https://fonts.googleapis.com">',
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap">',
@@ -210,6 +220,96 @@ def crumbs(items):
 
 def thumb(vid, size="mqdefault_live"):
     return f"https://i.ytimg.com/vi/{vid}/{size}.jpg"
+
+
+def jpeg_size(data):
+    """Parse width and height from a JPEG byte buffer using only the standard library."""
+    if len(data) < 4 or data[0:2] != b"\xff\xd8":
+        return None
+    i, n = 2, len(data)
+    while i + 1 < n:
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        while i < n and data[i] == 0xFF:
+            i += 1
+        if i >= n:
+            break
+        marker = data[i]
+        i += 1
+        if marker in (0xD8, 0xD9, 0x01) or 0xD0 <= marker <= 0xD7:
+            continue
+        if i + 2 > n:
+            break
+        seg_len = struct.unpack(">H", data[i:i + 2])[0]
+        if seg_len < 2 or i + seg_len > n:
+            break
+        if marker in _SOF_MARKERS and seg_len >= 7:
+            h, w = struct.unpack(">HH", data[i + 3:i + 7])
+            return (w, h)
+        i += seg_len
+    return None
+
+
+def probe_yt_thumb(vid):
+    """Verify whether a 1280x720 YouTube live thumbnail exists; fall back to hqdefault_live."""
+    for variant in HD_VARIANTS:
+        url = thumb(vid, variant)
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=10) as r:
+                if r.status != 200:
+                    continue
+                dims = jpeg_size(r.read())
+                if dims and dims[0] >= 1200 and dims[1] >= 675:
+                    return variant
+        except Exception:
+            continue
+    return FALLBACK_VARIANT
+
+
+def verify_hd_thumbs(targets):
+    """Probe HD live thumbnails in parallel for entity list [(entity, vid), ...]."""
+    todo = {}
+    for e, vid in targets:
+        if not vid:
+            continue
+        cached = (e.get("thumb_variant") or {}).get(vid)
+        if cached not in (*HD_VARIANTS, FALLBACK_VARIANT):
+            todo[vid] = e
+    if not todo:
+        return
+    results = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        futs = {pool.submit(probe_yt_thumb, vid): vid for vid in todo}
+        for fut in concurrent.futures.as_completed(futs):
+            vid = futs[fut]
+            try:
+                results[vid] = fut.result()
+            except Exception:
+                results[vid] = FALLBACK_VARIANT
+    counts = {}
+    for e, vid in targets:
+        if vid in results:
+            e["thumb_variant"] = {vid: results[vid]}
+        v = (e.get("thumb_variant") or {}).get(vid, FALLBACK_VARIANT)
+        counts[v] = counts.get(v, 0) + 1
+    print(f"HD thumbnails checked ({len(results)} new, {len(targets)} total): {counts}")
+
+
+def best_thumb(e, vid):
+    variant = (e.get("thumb_variant") or {}).get(vid) if e else None
+    if variant not in (*HD_VARIANTS, FALLBACK_VARIANT):
+        variant = FALLBACK_VARIANT
+    return thumb(vid, variant)
+
+
+def trim_words(text, limit):
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(" ", 1)[0]
+    return (cut if cut else text[:limit - 1]).rstrip(".,;:") + "…"
 
 
 def card(e, c, sub=None):
@@ -260,15 +360,27 @@ def cam_page(e, c, ctx):
 
     ld = [crumb_ld]
     started = (e.get("started") or {}).get(vid)
+    og_img = best_thumb(e, vid)
     if c and started:
-        vo = {"@context": "https://schema.org", "@type": "VideoObject", "name": e.get("video_name") or f"{name} live cam",
-              "description": e.get("note") or desc, "thumbnailUrl": thumb(vid, "hqdefault_live"), "uploadDate": started,
-              "embedUrl": f"https://www.youtube.com/embed/{vid}"}
+        vo = {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": e.get("video_name") or f"{name} live cam",
+            "description": e.get("note") or desc,
+            "thumbnailUrl": [og_img],
+            "uploadDate": started,
+            "embedUrl": f"https://www.youtube.com/embed/{vid}",
+            "publication": {
+                "@type": "BroadcastEvent",
+                "isLiveBroadcast": True,
+                "startDate": started,
+            },
+        }
         if place:
             vo["contentLocation"] = {"@type": "Place", "name": place}
         ld.insert(0, vo)
 
-    b = [head(title, desc, path, robots, og_image=thumb(vid, "hqdefault_live"), og_type="video.other", jsonld=ld), TOP, '<main class="wrap">', crumb_html]
+    b = [head(title, desc, path, robots, og_image=og_img, og_type="video.other", jsonld=ld), TOP, '<main class="wrap">', crumb_html]
     b.append(f'<h1>{esc(h1)}</h1>')
     kicker = [esc(place)] if place else []
     if last:
@@ -333,10 +445,27 @@ def cam_page(e, c, ctx):
 
 def hub_page(kind, key, slugs, ctx, title, desc, h1, intro, indexable, trail, extra=""):
     path = f"/{kind}/{key}/"
-    robots = "index, follow" if indexable else "noindex, follow"
+    robots = "index, follow, max-image-preview:large" if indexable else "noindex, follow"
     crumb_html, crumb_ld = crumbs(trail)
-    first = ctx["live"][slugs[0]]["id"] if slugs else None
-    b = [head(title, desc, path, robots, og_image=thumb(first, "hqdefault_live") if first else None, jsonld=[crumb_ld]), TOP, '<main class="wrap">', crumb_html,
+    first_slug = slugs[0] if slugs else None
+    og_img = best_thumb(ctx["ents"][first_slug], ctx["live"][first_slug]["id"]) if first_slug else None
+    col_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": h1,
+        "description": desc,
+        "url": SITE + path,
+        "isPartOf": {"@id": f"{SITE}/#website"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(slugs),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "url": f"{SITE}/live/{s}/", "name": ctx["live"][s]["n"]}
+                for i, s in enumerate(slugs, 1)
+            ],
+        },
+    }
+    b = [head(title, desc, path, robots, og_image=og_img, jsonld=[crumb_ld, col_ld]), TOP, '<main class="wrap">', crumb_html,
          f"<h1>{esc(h1)}</h1>"]
     if intro:
         b.append(f'<p class="intro">{esc(intro)}</p>')
@@ -356,9 +485,26 @@ def hub_page(kind, key, slugs, ctx, title, desc, h1, intro, indexable, trail, ex
 def index_page(kind, title, desc, h1, intro, groups, indexable, trail):
     """groups: [(heading or None, [(href, name, count, video_id)])]."""
     path = f"/{kind}/"
-    robots = "index, follow" if indexable else "noindex, follow"
+    robots = "index, follow, max-image-preview:large" if indexable else "noindex, follow"
     crumb_html, crumb_ld = crumbs(trail)
-    b = [head(title, desc, path, robots, jsonld=[crumb_ld]), TOP, '<main class="wrap">', crumb_html, f"<h1>{esc(h1)}</h1>", f'<p class="intro">{esc(intro)}</p>']
+    flat = [item for _, items in groups for item in items]
+    col_ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": h1,
+        "description": desc,
+        "url": SITE + path,
+        "isPartOf": {"@id": f"{SITE}/#website"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(flat),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "url": f"{SITE}{href}", "name": name}
+                for i, (href, name, _, _) in enumerate(flat, 1)
+            ],
+        },
+    }
+    b = [head(title, desc, path, robots, jsonld=[crumb_ld, col_ld]), TOP, '<main class="wrap">', crumb_html, f"<h1>{esc(h1)}</h1>", f'<p class="intro">{esc(intro)}</p>']
     for heading, items in groups:
         if heading:
             b.append(f"<h2>{esc(heading)}</h2>")
@@ -419,6 +565,17 @@ def build(fetch_dates=False):
     country_hubs = {k: v for k, v in country_cams.items() if len(v) >= HUB_MIN}
     ctx = dict(ents=ents, live=live, animal_hubs=animal_hubs, country_cams=country_cams, country_hubs=country_hubs,
                today=today, last_rows=last_rows)
+
+    # Probe 1280x720 YouTube live thumbnails (cached in data/cams.json) for indexable cams & hub covers
+    thumb_targets = {}
+    for s, e in ents.items():
+        if s in live and e.get("note_ok") and e.get("note"):
+            thumb_targets[live[s]["id"]] = e
+    for slugs in animal_hubs.values():
+        if slugs:
+            s0 = slugs[0]
+            thumb_targets[live[s0]["id"]] = ents[s0]
+    verify_hd_thumbs([(e, vid) for vid, e in thumb_targets.items()])
 
     pages = []  # (path, html, indexable, core)
     for s, e in ents.items():
@@ -510,22 +667,87 @@ def build(fetch_dates=False):
     old = state.get("/")
     new_state["/"] = {"h": home_h, "mod": old["mod"] if old and old["h"] == home_h else day, "index": True}
     # hand-made pages that belong in the sitemap too
-    for extra in ["/field-station/"]:
-        f = os.path.join(ROOT, extra.strip("/"), "index.html")
+    for extra in ["/field-station/", "/about.html", "/contact.html", "/privacy.html"]:
+        rel = extra.lstrip("/") if extra.endswith(".html") else extra.strip("/") + "/index.html"
+        f = os.path.join(ROOT, rel)
         if not os.path.exists(f): continue
         eh = hashlib.sha1(open(f, "rb").read()).hexdigest()[:12]
         old = state.get(extra)
         new_state[extra] = {"h": eh, "mod": old["mod"] if old and old["h"] == eh else day, "index": True}
 
     def urlset(paths):
-        rows = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{new_state[p]['mod']}</lastmod></url>" for p in sorted(paths))
+        rows = "".join(f"<url><loc>{xml_esc(SITE + p)}</loc><lastmod>{new_state[p]['mod']}</lastmod></url>" for p in sorted(paths))
         return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{rows}</urlset>\n'
+
+    live_by_path = {f"/live/{s}/": (ents[s], live[s]) for s in live}
+
+    def video_urlset(paths):
+        rows = []
+        for p in sorted(paths):
+            pair = live_by_path.get(p)
+            if not pair:
+                continue
+            e, c = pair
+            vid = c["id"]
+            name = e["n"]
+            place = c.get("p") or ""
+            city = place.split(",")[0].strip()
+            vtitle = trim_words(e.get("video_name") or (f"{name} live cam" if city.lower() in name.lower() else f"{name} live cam, {city}"), 100)
+            vdesc = trim_words(e.get("note") or e.get("desc") or f"Live cam: {name}", 2048)
+            started = (e.get("started") or {}).get(vid)
+            pub_xml = f"<video:publication_date>{xml_esc(started)}</video:publication_date>" if started else ""
+            rows.append(
+                f"<url><loc>{xml_esc(SITE + p)}</loc><lastmod>{new_state[p]['mod']}</lastmod>"
+                f"<video:video>"
+                f"<video:thumbnail_loc>{xml_esc(best_thumb(e, vid))}</video:thumbnail_loc>"
+                f"<video:title>{xml_esc(vtitle)}</video:title>"
+                f"<video:description>{xml_esc(vdesc)}</video:description>"
+                f"<video:player_loc>{xml_esc(f'https://www.youtube.com/embed/{vid}')}</video:player_loc>"
+                f"{pub_xml}"
+                f"<video:family_friendly>yes</video:family_friendly>"
+                f"<video:live>yes</video:live>"
+                f"</video:video></url>"
+            )
+        return (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">'
+            + "".join(rows) + "</urlset>\n"
+        )
+
+    def exp_urlset(paths):
+        pset = set(paths)
+        rows = []
+        for p in sorted(paths):
+            en_p = p[:-3] if p.endswith("/ru/") else p
+            ru_p = en_p + "ru/"
+            alt_xml = ""
+            if en_p in pset and ru_p in pset:
+                alt_xml = (
+                    f'<xhtml:link rel="alternate" hreflang="en" href="{xml_esc(SITE + en_p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="ru" href="{xml_esc(SITE + ru_p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="x-default" href="{xml_esc(SITE + en_p)}"/>'
+                )
+            rows.append(f"<url><loc>{xml_esc(SITE + p)}</loc><lastmod>{new_state[p]['mod']}</lastmod>{alt_xml}</url>")
+        return (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+            + "".join(rows) + "</urlset>\n"
+        )
+
     idx = [p for p, v in new_state.items() if v["index"]]
     live_paths = [p for p in idx if p.startswith("/live/")]
-    hub_paths = [p for p in idx if not p.startswith("/live/")]
+    exp_paths = [p for p in idx if p.startswith("/field-station/e/")]
+    hub_paths = [p for p in idx if not p.startswith("/live/") and not p.startswith("/field-station/e/")]
     write("sitemaps/hubs.xml", urlset(hub_paths))
-    write("sitemaps/live.xml", urlset(live_paths))
-    mods = {"hubs": max([new_state[p]["mod"] for p in hub_paths] or [day]), "live": max([new_state[p]["mod"] for p in live_paths] or [day])}
+    write("sitemaps/expeditions.xml", exp_urlset(exp_paths))
+    write("sitemaps/live.xml", video_urlset(live_paths))
+    mods = {
+        "hubs": max([new_state[p]["mod"] for p in hub_paths] or [day]),
+        "expeditions": max([new_state[p]["mod"] for p in exp_paths] or [day]),
+        "live": max([new_state[p]["mod"] for p in live_paths] or [day]),
+    }
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<sitemap><loc>{SITE}/sitemaps/{n}.xml</loc><lastmod>{m}</lastmod></sitemap>" for n, m in mods.items()) + "</sitemapindex>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")

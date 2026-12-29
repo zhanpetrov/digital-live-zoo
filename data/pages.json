@@ -2205,32 +2205,32 @@
   "index": false
  },
  "/animals/penguins/": {
-  "h": "077c1b5d053b",
+  "h": "86fb8f722939",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/farm-animals/": {
-  "h": "aae5950297c0",
+  "h": "a7f9ef5e4be5",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/great-apes/": {
-  "h": "898735f309d0",
+  "h": "a6338961d429",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/cats/": {
-  "h": "a5735cdb5600",
+  "h": "a208f36bf8e1",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/raccoons/": {
-  "h": "79160a944ef0",
+  "h": "2fb29231c7ac",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/backyard-birds/": {
-  "h": "b4bf989186cb",
+  "h": "87e9158084cd",
   "mod": "2026-12-28",
   "index": true
  },
@@ -2240,48 +2240,48 @@
   "index": false
  },
  "/animals/bald-eagles/": {
-  "h": "7e53f373af21",
+  "h": "4ba701332fc3",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/owls/": {
-  "h": "a48560e4222a",
+  "h": "1700ff723700",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/tigers/": {
-  "h": "811e5d0d44c7",
+  "h": "a1ce61c63f62",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/bats/": {
-  "h": "9f06cb0c43c4",
-  "mod": "2026-12-27",
+  "h": "3bde0602f206",
+  "mod": "2026-12-28",
   "index": true
  },
  "/animals/coral-reefs/": {
-  "h": "9465f078b73d",
+  "h": "8f624693eb0c",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/deer/": {
-  "h": "7c848d1569bb",
+  "h": "d7cfd3ecaab1",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/ospreys/": {
-  "h": "44d2d5b7a2ae",
+  "h": "d8806613a3c7",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/horses/": {
-  "h": "b3aa209465c0",
+  "h": "6c01ad67dcdd",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/elephants/": {
-  "h": "bae57e838f92",
-  "mod": "2026-12-24",
+  "h": "0d94156009ef",
+  "mod": "2026-12-28",
   "index": true
  },
  "/animals/elk/": {
@@ -2290,37 +2290,37 @@
   "index": false
  },
  "/animals/squirrels/": {
-  "h": "36e99a34383e",
+  "h": "259d3b888d29",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/wildebeest-migration/": {
-  "h": "2ab2a599bfa9",
+  "h": "bebb34e5de5f",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/dogs/": {
-  "h": "439e46dcd9a0",
+  "h": "406131f93c70",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/hummingbirds/": {
-  "h": "3d47c0364c28",
+  "h": "8acd783e1f64",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/giraffes/": {
-  "h": "e52cc2ac4309",
-  "mod": "2026-12-14",
+  "h": "51eafe7cd172",
+  "mod": "2026-12-28",
   "index": true
  },
  "/animals/goats/": {
-  "h": "620c5f1a68d5",
-  "mod": "2026-12-27",
+  "h": "62051054f628",
+  "mod": "2026-12-28",
   "index": true
  },
  "/animals/seals/": {
-  "h": "030103bfd151",
+  "h": "2d8f6688a155",
   "mod": "2026-12-28",
   "index": true
  },
@@ -2330,27 +2330,27 @@
   "index": false
  },
  "/animals/peregrine-falcons/": {
-  "h": "ab13f70d5960",
+  "h": "311353a4d756",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/otters/": {
-  "h": "e9017a789cd8",
+  "h": "da5f80aa98e4",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/storks/": {
-  "h": "a4d0810e58c8",
+  "h": "41fd7c1f2eb9",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/wolves/": {
-  "h": "7e67e34904d6",
+  "h": "c35cc61c8ed6",
   "mod": "2026-12-28",
   "index": true
  },
  "/animals/": {
-  "h": "ee65e3aa4072",
+  "h": "0b9f2206e0ed",
   "mod": "2026-12-28",
   "index": true
  },
@@ -3510,13 +3510,28 @@
   "index": true
  },
  "/": {
-  "h": "2d8ec9ecce4c",
-  "mod": "2026-12-26",
+  "h": "dbc63c11fdf9",
+  "mod": "2026-12-28",
   "index": true
  },
  "/field-station/": {
-  "h": "619ff30ce780",
-  "mod": "2026-10-31",
+  "h": "4b7a5bd22f74",
+  "mod": "2026-12-28",
+  "index": true
+ },
+ "/about.html": {
+  "h": "e55e99289038",
+  "mod": "2026-12-28",
+  "index": true
+ },
+ "/contact.html": {
+  "h": "66f7ff072e35",
+  "mod": "2026-12-28",
+  "index": true
+ },
+ "/privacy.html": {
+  "h": "35bbcd228080",
+  "mod": "2026-12-28",
   "index": true
  }
 }
