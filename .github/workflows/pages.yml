@@ -4,7 +4,7 @@ name: Build cam pages
 on:
   push:
     branches: [main]
-    paths: [catalog.json, mfk.json, data/cams.json, data/hubs.json, tools/build_pages.py, tools/taxonomy.py]
+    paths: [catalog.json, mfk.json, data/cams.json, data/hubs.json, tools/build_pages.py, tools/build_expeditions.py, tools/taxonomy.py, field-station/expeditions-data.js]
   schedule:
     - cron: "27 17 * * *"
   workflow_dispatch:
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A live animals places habitats sitemaps sitemap.xml robots.txt slugs.json data index.html
+          git add -A live animals places habitats field-station/e sitemaps sitemap.xml robots.txt slugs.json data index.html
           git commit -q -m "Rebuild cam pages" || exit 0
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 7; done
           exit 1
