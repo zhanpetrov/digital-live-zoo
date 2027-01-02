@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:24:58Z",
+ "updated": "2027-01-02T15:25:04Z",
  "note": "Live, embeddable streams not yet in the zoo. To add one, write a catalog entry for it; to hide it for good, move its id to 'rejected'.",
  "candidates": {
   "AWkvTtxGmMo": {
@@ -7,7 +7,7 @@
    "channel": "Brownville's Food Pantry For Deer",
    "channel_url": "https://www.youtube.com/@BrownvillesFoodPantryForDeer",
    "cid": "",
-   "viewers": 917,
+   "viewers": 791,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-16"
   },
@@ -16,43 +16,43 @@
    "channel": "Brownville's Food Pantry For Deer",
    "channel_url": "https://www.youtube.com/@BrownvillesFoodPantryForDeer",
    "cid": "",
-   "viewers": 341,
+   "viewers": 361,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-13"
-  },
-  "DZATg9PUOHk": {
-   "title": "Brownville's Food Pantry For Deer \"Richard's PTZ\"",
-   "channel": "Brownville's Food Pantry For Deer",
-   "channel_url": "https://www.youtube.com/@BrownvillesFoodPantryForDeer",
-   "cid": "",
-   "viewers": 259,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-03"
   },
   "CIdBoXPYCGw": {
    "title": "Brownville's Food Pantry For Deer \"Trail View\"",
    "channel": "Brownville's Food Pantry For Deer",
    "channel_url": "https://www.youtube.com/@BrownvillesFoodPantryForDeer",
    "cid": "",
-   "viewers": 254,
+   "viewers": 247,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-16"
   },
-  "ThGtckZhldE": {
-   "title": "Live Bird Feeder Cam Germany 4K 60fps | Real Binaural 3D Sound | No AI",
-   "channel": "NatureTec",
-   "channel_url": "https://www.youtube.com/@NatureTec",
+  "DZATg9PUOHk": {
+   "title": "Brownville's Food Pantry For Deer \"Richard's PTZ\"",
+   "channel": "Brownville's Food Pantry For Deer",
+   "channel_url": "https://www.youtube.com/@BrownvillesFoodPantryForDeer",
    "cid": "",
-   "viewers": 70,
+   "viewers": 230,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-11-03"
+  },
+  "28U-t3fA9ks": {
+   "title": "🚢 Handelskade | Curacao World Heritage | LIVE Cam",
+   "channel": "SHOWME Caribbean",
+   "channel_url": "https://www.youtube.com/@SHOWMECaribbean",
+   "cid": "",
+   "viewers": 116,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-10-14"
   },
   "LAo1ww3zkkQ": {
    "title": "EarthCam Live: Western Wall  (Jerusalem, Israel)",
    "channel": "EarthCam",
    "channel_url": "https://www.youtube.com/@earthcam",
    "cid": "",
-   "viewers": 40,
+   "viewers": 51,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-02"
   },
@@ -61,34 +61,16 @@
    "channel": "Gettysburg LiveCam",
    "channel_url": "https://www.youtube.com/@gettysburglivecam9188",
    "cid": "",
-   "viewers": 39,
+   "viewers": 30,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-29"
-  },
-  "QxFFjXu_zqs": {
-   "title": "EarthCam Live: New Orleans Balcony View",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "",
-   "viewers": 25,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
-  },
-  "V71MwYtM6OY": {
-   "title": "EarthCam Live:  Seaside Heights, NJ - North View",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "",
-   "viewers": 22,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-04"
   },
   "-iBIy_lnINc": {
    "title": "Kozubszczyzna - Wybieg",
    "channel": "WorldCam",
    "channel_url": "https://www.youtube.com/@kameryinternetowe",
    "cid": "",
-   "viewers": 21,
+   "viewers": 24,
    "via": "channel already in the zoo",
    "first_seen": "2026-10-14"
   },
@@ -97,144 +79,135 @@
    "channel": "Boston and Maine Live",
    "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
    "cid": "",
-   "viewers": 17,
+   "viewers": 22,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-30"
-  },
-  "EE0L-iPdoeU": {
-   "title": "EarthCam Live: Philadelphia, PA",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "",
-   "viewers": 13,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-09"
-  },
-  "W9ghgZD6Ugw": {
-   "title": "EarthCam Live:  Chicago Skydeck Cam (Chicago, IL)",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "",
-   "viewers": 13,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-20"
-  },
-  "i7OhLO2zpFs": {
-   "title": "LIVE Sandhill Crane Migration Cam: Audubon's Rowe Sanctuary | explore.org",
-   "channel": "Explore Hummingbird & Bird Migration Cams",
-   "channel_url": "https://www.youtube.com/@ExploreHummingbirds",
-   "cid": "",
-   "viewers": 13,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-23"
-  },
-  "FyGb2TZB344": {
-   "title": "Castillo de San Marcos Fort LIVE 24/7 | St. Augustine",
-   "channel": "See St. Augustine",
-   "channel_url": "https://www.youtube.com/@seestaug",
-   "cid": "",
-   "viewers": 12,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-24"
-  },
-  "Syl86r2ChtM": {
-   "title": "EarthCamTV 3 Live:  Trending Cams",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "",
-   "viewers": 12,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-09"
   },
   "NGAvj3uhOHA": {
    "title": "BirdMania WebCam5",
    "channel": "BirdMania - Madárpark",
    "channel_url": "https://www.youtube.com/@BirdMania-Madarpark",
    "cid": "",
-   "viewers": 12,
+   "viewers": 18,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-01"
+  },
+  "Syl86r2ChtM": {
+   "title": "EarthCamTV 3 Live:  Trending Cams",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
+   "viewers": 15,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-09"
   },
   "7H6smTxQnzc": {
    "title": "E1 Nest Cam",
    "channel": "bald eagle",
    "channel_url": "https://www.youtube.com/@KNFcams",
    "cid": "",
-   "viewers": 12,
+   "viewers": 15,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-18"
+  },
+  "EE0L-iPdoeU": {
+   "title": "EarthCam Live: Philadelphia, PA",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
+   "viewers": 14,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-09"
   },
   "bI7u8SodArk": {
    "title": "Animal spycam | Woody's Veilige Haven Texel Katten | Kattenkamer",
    "channel": "WoodysVeiligeHaven",
    "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
    "cid": "",
+   "viewers": 13,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-20"
+  },
+  "ItdXaWUVF48": {
+   "title": "Africam Rosie's Pan powered by EXPLORE.org",
+   "channel": "Explore Africa",
+   "channel_url": "https://www.youtube.com/@ExploreAfrica",
+   "cid": "",
+   "viewers": 12,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-22"
+  },
+  "V71MwYtM6OY": {
+   "title": "EarthCam Live:  Seaside Heights, NJ - North View",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
+   "viewers": 12,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-04"
+  },
+  "QxFFjXu_zqs": {
+   "title": "EarthCam Live: New Orleans Balcony View",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
+   "viewers": 12,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-10-14"
+  },
+  "W9ghgZD6Ugw": {
+   "title": "EarthCam Live:  Chicago Skydeck Cam (Chicago, IL)",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
    "viewers": 11,
    "via": "channel already in the zoo",
    "first_seen": "2026-11-20"
   },
-  "vvLmZboeulg": {
-   "title": "Kodeń - Transmisja mszy",
-   "channel": "WorldCam",
-   "channel_url": "https://www.youtube.com/@kameryinternetowe",
+  "o5Ie_LpZ9uk": {
+   "title": "EarthCam Live:  Statue of Liberty",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
    "cid": "",
-   "viewers": 11,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "W9lkrGf9ldI": {
-   "title": "Kozubszczyzna - oczko wodne",
-   "channel": "WorldCam",
-   "channel_url": "https://www.youtube.com/@kameryinternetowe",
-   "cid": "",
-   "viewers": 11,
+   "viewers": 10,
    "via": "channel already in the zoo",
    "first_seen": "2026-10-14"
-  },
-  "l98p6IOG060": {
-   "title": "Bywyd Gwyllt Glaslyn Wildlife - Ffrwd Byw / Live Stream 2 - Friends of the Ospreys Pont Croesor Nest",
-   "channel": "Bywyd Gwyllt Glaslyn Wildlife",
-   "channel_url": "https://www.youtube.com/@bywydgwylltglaslynwildlife687",
-   "cid": "",
-   "viewers": 10,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-11"
-  },
-  "pOP3szGiSFE": {
-   "title": "LIVE Wildlife & Bird of Prey Feeder Cam #1 (Tamási, Hungary)",
-   "channel": "Madarles - Live Bird Cams",
-   "channel_url": "https://www.youtube.com/@madarles",
-   "cid": "",
-   "viewers": 10,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-22"
-  },
-  "mNxI6aPshXk": {
-   "title": "Majete Wildlife Reserve LIVE - Auto-Switches to the Action",
-   "channel": "Pix African Cams",
-   "channel_url": "https://www.youtube.com/@PixAfricanCams",
-   "cid": "",
-   "viewers": 8,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-22"
-  },
-  "eubA20t8ZMk": {
-   "title": "🔴24/7 Squirrel Wonderland Live - no ads - #SqNL-5of6 🇺🇸🎗🇺🇦",
-   "channel": "SquirrelNest Live",
-   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
-   "cid": "",
-   "viewers": 8,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-24"
   },
   "mG2gAWY_Guw": {
    "title": "EarthCam Live:  Washington Monument (Washington, D.C.)",
    "channel": "EarthCam",
    "channel_url": "https://www.youtube.com/@earthcam",
    "cid": "",
-   "viewers": 7,
+   "viewers": 9,
    "via": "channel already in the zoo",
    "first_seen": "2026-11-09"
+  },
+  "TErlcpy5Vjw": {
+   "title": "Live Goats - Syman Says Farms Cam 3",
+   "channel": "Syman Says Farms LIVE",
+   "channel_url": "https://www.youtube.com/@SymanSaysFarms",
+   "cid": "",
+   "viewers": 9,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-25"
+  },
+  "W9lkrGf9ldI": {
+   "title": "Kozubszczyzna - oczko wodne",
+   "channel": "WorldCam",
+   "channel_url": "https://www.youtube.com/@kameryinternetowe",
+   "cid": "",
+   "viewers": 9,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-10-14"
+  },
+  "FyGb2TZB344": {
+   "title": "Castillo de San Marcos Fort LIVE 24/7 | St. Augustine",
+   "channel": "See St. Augustine",
+   "channel_url": "https://www.youtube.com/@seestaug",
+   "cid": "",
+   "viewers": 8,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-24"
   },
   "0ImA9IcyQwA": {
    "title": "🏝️ Klein Curaçao | Mermaid Boat Trips | LIVE Cam",
@@ -245,50 +218,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-10-14"
   },
-  "Ze7rK5K5e4Q": {
-   "title": "LIVE Wildlife & Bird of Prey Feeder Cam #2 (Tamási, Hungary)",
-   "channel": "Madarles - Live Bird Cams",
-   "channel_url": "https://www.youtube.com/@madarles",
-   "cid": "",
-   "viewers": 7,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-22"
-  },
-  "-Y7U1t8iTgk": {
-   "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
+  "FBGVAAdmpGw": {
+   "title": "\"Back Door\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
    "viewers": 6,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-28"
-  },
-  "wfuqjSNXZ14": {
-   "title": "West End Bald Eagle Nest Low Cam powered by EXPLORE.org",
-   "channel": "Explore Eagle Nest Cams",
-   "channel_url": "https://www.youtube.com/@ExploreBirds",
-   "cid": "",
-   "viewers": 6,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-21"
-  },
-  "nhffONcy8Eg": {
-   "title": "Iroquois National Wildlife Refuge Bald Eagle Camera",
-   "channel": "PixCams",
-   "channel_url": "https://www.youtube.com/@PixCams",
-   "cid": "",
-   "viewers": 6,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-18"
-  },
-  "Ro31VB4mhB4": {
-   "title": "C1–C4 | Uhu Webcams Gesamtansicht – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
-   "channel": "EGE – Gesellschaft zur Erhaltung der Eulen e.V.",
-   "channel_url": "https://www.youtube.com/@ege-eulen",
-   "cid": "",
-   "viewers": 6,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-13"
+   "first_seen": "2027-01-02"
   },
   "zAdSjbTdc88": {
    "title": "Kozubszczyzna - Wiata owiec i alpak",
@@ -299,23 +236,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-19"
   },
-  "dnPinTdkuxA": {
-   "title": "Živě z čapího hnízda na pivovarském komíně v Trutnově",
-   "channel": "HD internet s.r.o.",
-   "channel_url": "https://www.youtube.com/@HDinternetsro",
-   "cid": "",
-   "viewers": 6,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-20"
-  },
-  "uLgdUiT9WZQ": {
-   "title": "LIVE Dumpling Mountain - Katmai National Park, Alaska Camera | explore.org",
-   "channel": "Explore Northern Lights & Nature Meditation Cams",
-   "channel_url": "https://www.youtube.com/@ExploreZenDen",
+  "C5T0MyMfiVI": {
+   "title": "ECAD Puppies powered by EXPLORE.org",
+   "channel": "Explore Dogs",
+   "channel_url": "https://www.youtube.com/@ExploreDogs",
    "cid": "",
    "viewers": 5,
    "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
+   "first_seen": "2026-12-10"
   },
   "hWcg3CuCEYA": {
    "title": "EarthCam Live:  Herald Square (New York City)",
@@ -326,95 +254,122 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-11-28"
   },
-  "o5Ie_LpZ9uk": {
-   "title": "EarthCam Live:  Statue of Liberty",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
+  "wfuqjSNXZ14": {
+   "title": "West End Bald Eagle Nest Low Cam powered by EXPLORE.org",
+   "channel": "Explore Eagle Nest Cams",
+   "channel_url": "https://www.youtube.com/@ExploreBirds",
    "cid": "",
    "viewers": 5,
    "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
+   "first_seen": "2026-11-21"
   },
-  "6qaePuLvLQU": {
-   "title": "Majete Wildlife Reserve Cam 1 - LIVE from Malawi, Africa!",
-   "channel": "Pix African Cams",
-   "channel_url": "https://www.youtube.com/@PixAfricanCams",
+  "nhffONcy8Eg": {
+   "title": "Iroquois National Wildlife Refuge Bald Eagle Camera",
+   "channel": "PixCams",
+   "channel_url": "https://www.youtube.com/@PixCams",
    "cid": "",
    "viewers": 5,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-11-18"
   },
-  "TErlcpy5Vjw": {
-   "title": "Live Goats - Syman Says Farms Cam 3",
-   "channel": "Syman Says Farms LIVE",
-   "channel_url": "https://www.youtube.com/@SymanSaysFarms",
+  "_1_8X4psoPs": {
+   "title": "PixCams.com PA Bird Feeder 1",
+   "channel": "PixCams",
+   "channel_url": "https://www.youtube.com/@PixCams",
    "cid": "",
    "viewers": 5,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-25"
-  },
-  "Gx7ToOnsNEA": {
-   "title": "Animal spycam | Woody's Veilige Haven Texel | Hal",
-   "channel": "WoodysVeiligeHaven",
-   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
-   "cid": "",
-   "viewers": 5,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "1CQVs9LauIY": {
-   "title": "King Pine Summit Cam, New Hampshire USA",
-   "channel": "Boston and Maine Live",
-   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
-   "cid": "",
-   "viewers": 5,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
-  },
-  "H_mJ5vgiaCM": {
-   "title": "Chocorua Lake, New Hampshire - Live Cam",
-   "channel": "Boston and Maine Live",
-   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
-   "cid": "",
-   "viewers": 5,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
-  },
-  "C5T0MyMfiVI": {
-   "title": "ECAD Puppies powered by EXPLORE.org",
-   "channel": "Explore Dogs",
-   "channel_url": "https://www.youtube.com/@ExploreDogs",
-   "cid": "",
-   "viewers": 4,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-10"
-  },
-  "h50yfB2iTxk": {
-   "title": "Tower Cam - FalconCam Project LIVE",
-   "channel": "FalconCam Project",
-   "channel_url": "https://www.youtube.com/@FalconCamProject",
-   "cid": "",
-   "viewers": 4,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-01"
   },
-  "VuZaWzhXSAI": {
-   "title": "Ledge Camera -FalconCam Project LIVE",
-   "channel": "FalconCam Project",
-   "channel_url": "https://www.youtube.com/@FalconCamProject",
+  "eubA20t8ZMk": {
+   "title": "🔴24/7 Squirrel Wonderland Live - no ads - #SqNL-5of6 🇺🇸🎗🇺🇦",
+   "channel": "SquirrelNest Live",
+   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-24"
+  },
+  "1rxaHU_ZY_4": {
+   "title": "LIVE Bird Bath Cam",
+   "channel": "NatureTec",
+   "channel_url": "https://www.youtube.com/@NatureTec",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-02"
+  },
+  "4MSVhQZth8w": {
+   "title": "Jūras ērgļi (Haliaeetus albicilla) Durbē",
+   "channel": "Latvijas Dabas fonds",
+   "channel_url": "https://www.youtube.com/@LatvijasDabasfondsOnline",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-01"
+  },
+  "l98p6IOG060": {
+   "title": "Bywyd Gwyllt Glaslyn Wildlife - Ffrwd Byw / Live Stream 2 - Friends of the Ospreys Pont Croesor Nest",
+   "channel": "Bywyd Gwyllt Glaslyn Wildlife",
+   "channel_url": "https://www.youtube.com/@bywydgwylltglaslynwildlife687",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-11"
+  },
+  "FVyEjgPD95I": {
+   "title": "BirdMania-WebCam-3",
+   "channel": "BirdMania - Madárpark",
+   "channel_url": "https://www.youtube.com/@BirdMania-Madarpark",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-10-14"
+  },
+  "pOP3szGiSFE": {
+   "title": "LIVE Wildlife & Bird of Prey Feeder Cam #1 (Tamási, Hungary)",
+   "channel": "Madarles - Live Bird Cams",
+   "channel_url": "https://www.youtube.com/@madarles",
+   "cid": "",
+   "viewers": 5,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-22"
+  },
+  "dyu9TwNQ-FQ": {
+   "title": "🔴 LIVE: Arizona Bird Feeder Cam (Acorn Woodpeckers, Goldfinches & More)",
+   "channel": "Bird Watching HQ",
+   "channel_url": "https://www.youtube.com/@BirdWatchingHQ",
+   "cid": "",
+   "viewers": 4,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-12"
+  },
+  "JH_NzhSsqis": {
+   "title": "USC Wrigley Catalina Marine Reserve powered by EXPLORE.org",
+   "channel": "Explore Oceans",
+   "channel_url": "https://www.youtube.com/@ExploreOceans",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
    "first_seen": "2026-10-14"
   },
-  "FhMFae-SZME": {
-   "title": "Red Squirrel feeder | RSPB Scotland Loch Leven",
-   "channel": "RSPB",
-   "channel_url": "https://www.youtube.com/@RSPBvideo",
+  "Ro31VB4mhB4": {
+   "title": "C1–C4 | Uhu Webcams Gesamtansicht – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
+   "channel": "EGE – Gesellschaft zur Erhaltung der Eulen e.V.",
+   "channel_url": "https://www.youtube.com/@ege-eulen",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-13"
+  },
+  "i7OhLO2zpFs": {
+   "title": "LIVE Sandhill Crane Migration Cam: Audubon's Rowe Sanctuary | explore.org",
+   "channel": "Explore Hummingbird & Bird Migration Cams",
+   "channel_url": "https://www.youtube.com/@ExploreHummingbirds",
+   "cid": "",
+   "viewers": 4,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-23"
   },
   "-TnGRL0-aqg": {
    "title": "🔥 A Fireplace You'll Want to Leave On | REAL Crackling Fire 24/7",
@@ -425,41 +380,41 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-23"
   },
-  "LA0eX1GXnx0": {
-   "title": "Kentucky Equine Adoption Center - Mares and More powered by Explore.org",
-   "channel": "Explore Farm Life",
-   "channel_url": "https://www.youtube.com/@ExploreFarmLife",
+  "6qaePuLvLQU": {
+   "title": "Majete Wildlife Reserve Cam 1 - LIVE from Malawi, Africa!",
+   "channel": "Pix African Cams",
+   "channel_url": "https://www.youtube.com/@PixAfricanCams",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-28"
   },
-  "VEzzgtrvWrc": {
-   "title": "Animal spycam | Woody's Veilige Haven Texel | Honden | 24/7 Livestream",
+  "D2pFqbXa57o": {
+   "title": "Animal spycam | Woody's Veilige Haven Texel | Kamer Reusje | 24/7 Livestream",
    "channel": "WoodysVeiligeHaven",
    "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-17"
+   "first_seen": "2026-12-22"
   },
-  "Ho_ZUV41Py8": {
-   "title": "SqNest.Live 🔴24/7 200 squirrel auto-cameras live - no ads #SqNL-4of7",
-   "channel": "SquirrelNest Live",
-   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
+  "H_mJ5vgiaCM": {
+   "title": "Chocorua Lake, New Hampshire - Live Cam",
+   "channel": "Boston and Maine Live",
+   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-11-24"
+   "first_seen": "2026-12-30"
   },
-  "1rxaHU_ZY_4": {
-   "title": "LIVE Bird Bath Cam",
-   "channel": "NatureTec",
-   "channel_url": "https://www.youtube.com/@NatureTec",
+  "rHLYM2Vk7wE": {
+   "title": "\"Pond Cam\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-31"
   },
   "jSq4IZT3o1M": {
    "title": "Scenic Katahdin",
@@ -470,95 +425,59 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-25"
   },
-  "FVyEjgPD95I": {
-   "title": "BirdMania-WebCam-3",
-   "channel": "BirdMania - Madárpark",
-   "channel_url": "https://www.youtube.com/@BirdMania-Madarpark",
+  "ziG9Ky_5B3g": {
+   "title": "Faucons UdeM - Caméra 1",
+   "channel": "Faucons UdeM",
+   "channel_url": "https://www.youtube.com/@FauconsUdeM",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
+   "first_seen": "2026-12-31"
   },
-  "moG5RtB1bx0": {
-   "title": "BirdMania - WebCam-1",
-   "channel": "BirdMania - Madárpark",
-   "channel_url": "https://www.youtube.com/@BirdMania-Madarpark",
+  "vvLmZboeulg": {
+   "title": "Kodeń - Transmisja mszy",
+   "channel": "WorldCam",
+   "channel_url": "https://www.youtube.com/@kameryinternetowe",
    "cid": "",
    "viewers": 4,
    "via": "channel already in the zoo",
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-31"
   },
-  "tJStk98-8KA": {
-   "title": "Trutnovský kostel - JZ směr | Live Webcam",
-   "channel": "HD internet s.r.o.",
-   "channel_url": "https://www.youtube.com/@HDinternetsro",
-   "cid": "",
-   "viewers": 4,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "-cgrK4BlDAY": {
-   "title": "🔴 Aves en DIRECTO - Reserva Ornitológica Riet Vell, Delta del Ebro",
-   "channel": "SEOBirdLife",
-   "channel_url": "https://www.youtube.com/@seobirdlife",
-   "cid": "",
-   "viewers": 4,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-09"
-  },
-  "m20bKZNdi98": {
-   "title": "LIVE Philippine Eagle - Wild Nest | Explore.org",
-   "channel": "Explore Live Nature Cams",
-   "channel_url": "https://www.youtube.com/@ExploreLiveNatureCams",
+  "7hKbyXxWT2k": {
+   "title": "Africam Boteti River Zebra Migration powered by EXPLORE.org",
+   "channel": "Explore Africa",
+   "channel_url": "https://www.youtube.com/@ExploreAfrica",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-11-25"
   },
-  "dyu9TwNQ-FQ": {
-   "title": "🔴 LIVE: Arizona Bird Feeder Cam (Acorn Woodpeckers, Goldfinches & More)",
-   "channel": "Bird Watching HQ",
-   "channel_url": "https://www.youtube.com/@BirdWatchingHQ",
+  "yE9AZ2u1lmc": {
+   "title": "LIVE Imperial Cormorant Colony - Patagonia - Rewilding Argentina | explore.org",
+   "channel": "Explore Penguin & Puffin Cams",
+   "channel_url": "https://www.youtube.com/@ExplorePenguinsandPuffins",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-11-27"
   },
-  "ORNGtJ7WB_8": {
-   "title": "St. Augustine Lighthouse LIVE 24/7 | Florida",
-   "channel": "See St. Augustine",
-   "channel_url": "https://www.youtube.com/@seestaug",
-   "cid": "",
-   "viewers": 3,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "JH_NzhSsqis": {
-   "title": "USC Wrigley Catalina Marine Reserve powered by EXPLORE.org",
-   "channel": "Explore Oceans",
-   "channel_url": "https://www.youtube.com/@ExploreOceans",
-   "cid": "",
-   "viewers": 3,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
-  },
-  "E5T2eHM8tcI": {
-   "title": "Two Harbors Bald Eagle Cam powered by EXPLORE.org",
-   "channel": "Explore Eagle Nest Cams",
-   "channel_url": "https://www.youtube.com/@ExploreBirds",
-   "cid": "",
-   "viewers": 3,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-19"
-  },
-  "jUS-CaVPNYU": {
-   "title": "U. S. Steel Red-Tailed Hawk Nest Camera",
-   "channel": "PixCams",
-   "channel_url": "https://www.youtube.com/@PixCams",
+  "kaXxGP5eb04": {
+   "title": "DEER FEEDER CAM — UP CLOSE & PERSONAL! 🦌 | LIVE 24/7",
+   "channel": "Eastern Backwoods Outdoors",
+   "channel_url": "https://www.youtube.com/@EasternBackwoodsOutdoors",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-29"
+  },
+  "B5I8GchAu5U": {
+   "title": "Prince and Friends - Kentucky Equine Adoption Center | explore.org",
+   "channel": "Explore Farm Life",
+   "channel_url": "https://www.youtube.com/@ExploreFarmLife",
+   "cid": "",
+   "viewers": 3,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-01"
   },
   "E40q-IRFMw4": {
    "title": "Outdoor Cat Area Live Cam",
@@ -569,35 +488,26 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-18"
   },
-  "_lJY3aCgRkY": {
-   "title": "Animal spycam | Woody's Veilige Haven Texel | Tuin | 24/7 Livestream",
-   "channel": "WoodysVeiligeHaven",
-   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
+  "rB_nzP76ktc": {
+   "title": "【LIVE】伊豆下田港",
+   "channel": "KTV12net /小林TV",
+   "channel_url": "https://www.youtube.com/@ktv12nettv87",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-11-20"
   },
-  "5C93_ZzJd1U": {
-   "title": "Little Miami Conservancy Bald Eagle Camera 2",
-   "channel": "Little Miami Conservancy",
-   "channel_url": "https://www.youtube.com/@LittleMiamiConservancy",
+  "Lpok0zri0bk": {
+   "title": "LIVE 4K Nest Box Cam - Wildwald Vosswinkel",
+   "channel": "NatureTec",
+   "channel_url": "https://www.youtube.com/@NatureTec",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-26"
   },
-  "1ebGqws8rWk": {
-   "title": "\"Behind Dresser\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
-   "cid": "",
-   "viewers": 3,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "L61cwj1Q6JA": {
-   "title": "\"Driveway\"  Raccoon Saloon",
+  "x8inAjfnTKQ": {
+   "title": "\"Outdoor Multi Cam\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
    "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
@@ -605,14 +515,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "z-lKSjkkbL4": {
-   "title": "Live🦉Steenuilen Bommelerwaard CAM.7-Buiten PTZ-2",
-   "channel": "Joan",
-   "channel_url": "https://www.youtube.com/@Joan-NL",
+  "3l5rryB3geM": {
+   "title": "\"Inside Multi Cam\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-10-14"
+   "first_seen": "2026-12-31"
   },
   "yEVARJgz7lo": {
    "title": "Strzelce - Bociany",
@@ -623,14 +533,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "vsXevNpyb5c": {
-   "title": "Černá hora - LD Hofmanky Express | Live Webcam",
-   "channel": "HD internet s.r.o.",
-   "channel_url": "https://www.youtube.com/@HDinternetsro",
+  "Ze7rK5K5e4Q": {
+   "title": "LIVE Wildlife & Bird of Prey Feeder Cam #2 (Tamási, Hungary)",
+   "channel": "Madarles - Live Bird Cams",
+   "channel_url": "https://www.youtube.com/@madarles",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-22"
   },
   "rBUrDMQsLbw": {
    "title": "Live kamera - výstavba dálničního mostu D11 v Trutnově - Poříčí pohledem z galerie EPO1",
@@ -641,14 +551,32 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-30"
   },
-  "3BZ-rgidYyU": {
-   "title": "🆕 NOVEDAD 🆕 Lechuza común · [Exterior] · Reserva Natural Riet Vell -🔴DIRECTO Delta del Ebro",
+  "x40rfRAEXBg": {
+   "title": "Žacléř - Rýchorské náměstí | Live Webcam",
+   "channel": "HD internet s.r.o.",
+   "channel_url": "https://www.youtube.com/@HDinternetsro",
+   "cid": "",
+   "viewers": 3,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-29"
+  },
+  "w30acCEXd6A": {
+   "title": "4️⃣ 愛され保護猫 じっちゃんのお部屋｜保護ねこの家24時間ライブ配信",
+   "channel": "保護ねこの家",
+   "channel_url": "https://www.youtube.com/@SNS",
+   "cid": "",
+   "viewers": 3,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-01"
+  },
+  "Aw34G6-pAJo": {
+   "title": "Lechuza común · [Interior] · Reserva Natural Riet Vell · 🔴DIRECTO Delta del Ebro",
    "channel": "SEOBirdLife",
    "channel_url": "https://www.youtube.com/@seobirdlife",
    "cid": "",
    "viewers": 3,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-09"
+   "first_seen": "2026-12-10"
   },
   "j7OLioCp1mg": {
    "title": "LIVE Nest Box - Kjøttmeis (Eurasian great tit) - Night guest - Gjøvik, Norway",
@@ -659,53 +587,26 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-19"
   },
-  "Njur5IV7icE": {
-   "title": "Live from Angama Mara | Maasai Mara, Kenya",
-   "channel": "Africam",
-   "channel_url": "https://www.youtube.com/@Africamvideos",
+  "QF2ojZmSTWs": {
+   "title": "Guide Dogs Mobility Cam powered by EXPLORE.org",
+   "channel": "Explore Dogs",
+   "channel_url": "https://www.youtube.com/@ExploreDogs",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-24"
   },
-  "OUc-R6Mtg0E": {
-   "title": "LIVE Great Green Macaw Nest Cam: Costa Rica - Macaw Recovery Network | explore.org",
-   "channel": "Explore Sloth and Macaws: Rainforest Wildlife",
-   "channel_url": "https://www.youtube.com/@ExploreSlothandMacaws",
+  "h8h8tFnpLj4": {
+   "title": "LIVE Bison Cam: Watering Hole – Grasslands National Park | explore.org",
+   "channel": "Explore Wolf & Bison Cams: North American Wildlife",
+   "channel_url": "https://www.youtube.com/@ExploreWolvesandBison",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-11-24"
   },
-  "HUauVl81j7E": {
-   "title": "Moody Gardens Pyramid Cam LIVE | Galveston, Texas",
-   "channel": "Moody Gardens",
-   "channel_url": "https://www.youtube.com/@TheMoodyGardens",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-27"
-  },
-  "BlpneEUfK-0": {
-   "title": "LIVE Whales & Seascape - Isla Tovita - Patagonia Azul Provincial Park, Chubut, Argentina.",
-   "channel": "Explore Whale Walrus & Seal Cams",
-   "channel_url": "https://www.youtube.com/@ExploreWhalesWalrusesSeals",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-26"
-  },
-  "2oV4Sg0ZkTM": {
-   "title": "6 Live Birdcams | One Stream • Real Wildlife 24/7 – Charter Group Birdcams",
-   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
-   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "wiVzU1mcCTA": {
-   "title": "EarthCam Live:  Tamariu, Spain",
+  "-Y7U1t8iTgk": {
+   "title": "EarthCam Live:  Wildwoods Cam (Wildwood, NJ)",
    "channel": "EarthCam",
    "channel_url": "https://www.youtube.com/@earthcam",
    "cid": "",
@@ -722,50 +623,32 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "yE9AZ2u1lmc": {
-   "title": "LIVE Imperial Cormorant Colony - Patagonia - Rewilding Argentina | explore.org",
-   "channel": "Explore Penguin & Puffin Cams",
-   "channel_url": "https://www.youtube.com/@ExplorePenguinsandPuffins",
+  "jaNayeUXb2Y": {
+   "title": "Live #CornellHawks Fernow Nest Fixed Cam",
+   "channel": "Cornell Lab Bird Cams-Channel 2",
+   "channel_url": "https://www.youtube.com/@CornellLabBirdCams-Channel2",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-11-27"
+   "first_seen": "2027-01-02"
   },
-  "_1_8X4psoPs": {
-   "title": "PixCams.com PA Bird Feeder 1",
-   "channel": "PixCams",
-   "channel_url": "https://www.youtube.com/@PixCams",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-01"
-  },
-  "CvazwVX3vZg": {
-   "title": "C1 | Uhu Webcam 1 Ahr – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
+  "G_GKyVKupo8": {
+   "title": "C5 | Uhu Webcam 5 Ahr – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
    "channel": "EGE – Gesellschaft zur Erhaltung der Eulen e.V.",
    "channel_url": "https://www.youtube.com/@ege-eulen",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
+   "first_seen": "2027-01-02"
   },
-  "58taS8R6q08": {
-   "title": "C2 | Uhu Webcam 2 Ahr – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
-   "channel": "EGE – Gesellschaft zur Erhaltung der Eulen e.V.",
-   "channel_url": "https://www.youtube.com/@ege-eulen",
+  "j1gKpKzdIjY": {
+   "title": "Peregrine Falcon Camera - Nest Box",
+   "channel": "Nebraska Game and Parks Commission",
+   "channel_url": "https://www.youtube.com/@NEGameAndParks",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-02"
-  },
-  "kaXxGP5eb04": {
-   "title": "DEER FEEDER CAM — UP CLOSE & PERSONAL! 🦌 | LIVE 24/7",
-   "channel": "Eastern Backwoods Outdoors",
-   "channel_url": "https://www.youtube.com/@EasternBackwoodsOutdoors",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-11-24"
   },
   "TdVizZWSsqE": {
    "title": "Soothing Stream in Nature ***LIVE***",
@@ -776,32 +659,23 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-28"
   },
-  "dqcCOYtHtes": {
-   "title": "Wisconsin Pasture Cam at Farm Sanctuary powered by EXPLORE.org",
+  "CvhjgMSzKWI": {
+   "title": "Live Farm Sanctuary Main Cow Barn and Pasture powered by EXPLORE.org",
    "channel": "Explore Farm Life",
    "channel_url": "https://www.youtube.com/@ExploreFarmLife",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-20"
   },
-  "DUzHtkaCQI0": {
-   "title": "Animal spycam | Woody's Veilige Haven Texel Katten | Katten Speeltuin | 24/7 Livestream",
+  "_lJY3aCgRkY": {
+   "title": "Animal spycam | Woody's Veilige Haven Texel | Tuin | 24/7 Livestream",
    "channel": "WoodysVeiligeHaven",
    "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-02"
-  },
-  "D2pFqbXa57o": {
-   "title": "Animal spycam | Woody's Veilige Haven Texel | Kamer Reusje | 24/7 Livestream",
-   "channel": "WoodysVeiligeHaven",
-   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-22"
+   "first_seen": "2026-12-05"
   },
   "lV2Kxmv5Bu4": {
    "title": "Animal spycam | Woody's Veilige Haven Texel Katten | Terras | 24/7 Livestream",
@@ -812,41 +686,59 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-17"
   },
-  "eoh3uirtDoc": {
-   "title": "🔴24/7 squirrel Shelly and babies born July 2025 #SqNL-6of6",
-   "channel": "SquirrelNest Live",
-   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
+  "QGT6Nqrdwbk": {
+   "title": "【LIVE】伊豆急下田駅前",
+   "channel": "KTV12net /小林TV",
+   "channel_url": "https://www.youtube.com/@ktv12nettv87",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-11-24"
+   "first_seen": "2026-12-28"
   },
-  "f1JBAUmJBMI": {
-   "title": "kerkuil Holten.",
-   "channel": "Flying2cloud-Nestkasten",
-   "channel_url": "https://www.youtube.com/@Flying2cloud-Holten",
+  "HwX9gI-t8Rs": {
+   "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
+   "channel": "【公式】熊本市動植物園 ライブカメラチャンネル",
+   "channel_url": "https://www.youtube.com/@kumamoto_doushokubutsuen_live",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "OVcqFalKRas": {
-   "title": "Torenvalkcamera 2",
-   "channel": "Flying2cloud-Nestkasten",
-   "channel_url": "https://www.youtube.com/@Flying2cloud-Holten",
+  "jKcaVPyz2ac": {
+   "title": "Live Webcam Texel: Golfbaan De Texelse – De Cocksdorp / Golfplatz",
+   "channel": "Texel Informatie Webcam",
+   "channel_url": "https://www.youtube.com/@Texel-Informatie",
+   "cid": "",
+   "viewers": 2,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
+  },
+  "5KjEXLo4qS0": {
+   "title": "Little Miami Conservancy Bald Eagle Camera 4",
+   "channel": "Little Miami Conservancy",
+   "channel_url": "https://www.youtube.com/@LittleMiamiConservancy",
+   "cid": "",
+   "viewers": 2,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-29"
+  },
+  "1CQVs9LauIY": {
+   "title": "King Pine Summit Cam, New Hampshire USA",
+   "channel": "Boston and Maine Live",
+   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
+   "cid": "",
+   "viewers": 2,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-30"
+  },
+  "Fw1pGq-eS_E": {
+   "title": "Blair Hill Inn, Moosehead Lake, Maine US",
+   "channel": "Boston and Maine Live",
+   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
-  },
-  "V0NK_kNYFMs": {
-   "title": "Glen Hazel Ground Cam",
-   "channel": "PixWildlifeCams",
-   "channel_url": "https://www.youtube.com/@PixWildlifeCams",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
   },
   "wUSeD5vIAGI": {
    "title": "Sally Mountain Cabins - Live Cam - Jackman, Maine",
@@ -857,8 +749,8 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "rHLYM2Vk7wE": {
-   "title": "\"Pond Cam\" Raccoon Saloon",
+  "yYq7n5QRvwQ": {
+   "title": "\"Attic Cam\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
    "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
@@ -866,8 +758,8 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "3l5rryB3geM": {
-   "title": "\"Inside Multi Cam\" Raccoon Saloon",
+  "ULByIdVXGRY": {
+   "title": "\"Over Porch\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
    "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
@@ -875,104 +767,68 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "xRXa7xI0TwI": {
-   "title": "\"Road View\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
+  "AorGWrn-vx8": {
+   "title": "🔴 Barn Owl Live 24/7 | Meet Buster | Peak District Owl Nest Box Cam with Sound",
+   "channel": "Barn Owl Live",
+   "channel_url": "https://www.youtube.com/@BarnOwllive",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-23"
   },
-  "gASgVAu2Npw": {
-   "title": "\"PTZ Multi\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "A0xbXiM4pjQ": {
-   "title": "\"Over Shed\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "vtSQZSJ6CQU": {
-   "title": "Pond Camera",
-   "channel": "Wildlife of Maine",
-   "channel_url": "https://www.youtube.com/@WildlifeofMaine",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "4MSVhQZth8w": {
-   "title": "Jūras ērgļi (Haliaeetus albicilla) Durbē",
-   "channel": "Latvijas Dabas fonds",
-   "channel_url": "https://www.youtube.com/@LatvijasDabasfondsOnline",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "0_Q0YJOaiu8": {
-   "title": "Faucons UdeM - Caméra 3",
-   "channel": "Faucons UdeM",
-   "channel_url": "https://www.youtube.com/@FauconsUdeM",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-26"
-  },
-  "2ShQXl3zTd0": {
-   "title": "🔴 DIRECTO Parque Nacional de Doñana (marisma), Andalucía; España",
+  "8DJyGfafYqw": {
+   "title": "EN DIRECTO 🔴 Madrigal de las Altas Torres  - Nido de cigüeña nº 1",
    "channel": "SEOBirdLife DIRECTO2",
    "channel_url": "https://www.youtube.com/@seobirdlifeDIRECTO2",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-21"
+   "first_seen": "2026-12-13"
   },
-  "w30acCEXd6A": {
-   "title": "4️⃣ 愛され保護猫 じっちゃんのお部屋｜保護ねこの家24時間ライブ配信",
+  "moG5RtB1bx0": {
+   "title": "BirdMania - WebCam-1",
+   "channel": "BirdMania - Madárpark",
+   "channel_url": "https://www.youtube.com/@BirdMania-Madarpark",
+   "cid": "",
+   "viewers": 2,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-11-14"
+  },
+  "1akaJIBbUbc": {
+   "title": "6️⃣ 保護猫たちのおトイレ見守りカメラ《健康管理用》&【 譲渡会のお知らせ】〔毎月第一日曜日譲渡会！＠大阪天王寺〕｜保護ねこの家24時間ライブ配信",
    "channel": "保護ねこの家",
    "channel_url": "https://www.youtube.com/@SNS",
    "cid": "",
    "viewers": 2,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-01"
+   "first_seen": "2027-01-02"
   },
-  "tDl3LozlkDc": {
-   "title": "3️⃣ 保護猫たちの見守りカメラ《左ジョイントケージ》【里親さま募集】｜保護ねこの家 24時間ライブ配信",
-   "channel": "保護ねこの家",
-   "channel_url": "https://www.youtube.com/@SNS",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "pMCTRP8dtBY": {
-   "title": "【ライブカメラ】エゾリスと野鳥のバードフィーダー Live Bird Feeder Cam Japan",
-   "channel": "LIVE-HOKKAIDO",
-   "channel_url": "https://www.youtube.com/@live-hokkaido",
-   "cid": "",
-   "viewers": 2,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "I1uEcxswdYw": {
-   "title": "Eagle Nest Live Texas 🦅 cam #1 (Nest)",
-   "channel": "Eagle Nest Live Texas 🦅",
-   "channel_url": "https://www.youtube.com/@EagleNestLiveTexas",
-   "cid": "UCZ2OZ8-Sdu-SC8-GgqmSVdA",
+  "mfm9cjg6Khw": {
+   "title": "LIVE Naknek River Cam - Katmai National Park | explore.org",
+   "channel": "Explore Manatee, River & Wetland Bird Cams",
+   "channel_url": "https://www.youtube.com/@ExploreManateesandRivers",
+   "cid": "UC7q505iPfTehVJUDYEm1jWw",
    "viewers": 1,
-   "via": "search: eagle nest live cam",
+   "via": "search: bear cam live",
+   "first_seen": "2026-10-19"
+  },
+  "gd13j8yCh6c": {
+   "title": "Socalmountains.com Goldmine Mountain (Big Bear) Live Streaming Cam",
+   "channel": "Socalmountains",
+   "channel_url": "https://www.youtube.com/@socalmountains1803",
+   "cid": "UCUyHh9bRlaPmQPuZ8B4Mt8A",
+   "viewers": 1,
+   "via": "search: bear cam live",
    "first_seen": "2027-01-01"
+  },
+  "tkh8PmqHEdA": {
+   "title": "Live Penguin Cam (Colony View) | California Academy of Sciences",
+   "channel": "California Academy of Sciences",
+   "channel_url": "https://www.youtube.com/@calacademy",
+   "cid": "UCZvXaNYIcapCEcaJe_2cP7A",
+   "viewers": 1,
+   "via": "search: penguin cam live",
+   "first_seen": "2026-11-06"
   },
   "obN4dLWd3o0": {
    "title": "Seaside Osprey Cam",
@@ -983,41 +839,14 @@
    "via": "search: osprey cam live",
    "first_seen": "2026-10-21"
   },
-  "TZV_F8a25bQ": {
-   "title": "Live Osprey Nest Camera",
-   "channel": "Dewey Beach Lions",
-   "channel_url": "https://www.youtube.com/@deweybeachlions9767",
-   "cid": "UCdMCLHucL7Bw4bqh9XVvhww",
-   "viewers": 1,
-   "via": "search: osprey cam live",
-   "first_seen": "2027-01-01"
-  },
-  "4t2TxgM8YQs": {
-   "title": "Union County Falcon Cam",
-   "channel": "Conserve Wildlife Foundation of NJ",
-   "channel_url": "https://www.youtube.com/@ConserveWildlifeNJ",
-   "cid": "UCslB0gTL9xrmCOY44Ymheww",
+  "VuZaWzhXSAI": {
+   "title": "Ledge Camera -FalconCam Project LIVE",
+   "channel": "FalconCam Project",
+   "channel_url": "https://www.youtube.com/@FalconCamProject",
+   "cid": "UCNMulUCdUibAMPnaR1e0kEw",
    "viewers": 1,
    "via": "search: falcon cam live",
    "first_seen": "2026-10-14"
-  },
-  "cFtQqGanrX0": {
-   "title": "Dubuque County - Falcon Camera PTZ View",
-   "channel": "Dubuque County",
-   "channel_url": "https://www.youtube.com/@dubuquecounty2120",
-   "cid": "UCXFvtJQ2WWIsG8vVFVreYCQ",
-   "viewers": 1,
-   "via": "search: falcon cam live",
-   "first_seen": "2027-01-01"
-  },
-  "X5DgS8KxwvE": {
-   "title": "LIVE Storchennest Freilassing",
-   "channel": "Michael Rack, RSM Connect",
-   "channel_url": "https://www.youtube.com/@michaelrackrsmconnect6848",
-   "cid": "UCicXFpjm_WuqY2qktPDKZjA",
-   "viewers": 1,
-   "via": "search: stork nest live cam",
-   "first_seen": "2026-10-21"
   },
   "JG1vxr_CHGA": {
    "title": "Storchennest Webcam Erlln. Livestream Webcam an der Freiberger Mulde in Sachsen",
@@ -1028,35 +857,8 @@
    "via": "search: stork nest live cam",
    "first_seen": "2027-01-01"
   },
-  "79vKd51GxpQ": {
-   "title": "Livestream von Storchennest Hamm",
-   "channel": "Storchennest Hamm",
-   "channel_url": "https://www.youtube.com/@Storchennest_Hamm",
-   "cid": "UCY7iw9z3QVvDBnTUEjEd6cw",
-   "viewers": 1,
-   "via": "search: stork nest live cam",
-   "first_seen": "2027-01-01"
-  },
-  "AkpYw1e-cyg": {
-   "title": "LIVE Hummingbird Cam 24/7 Wintering Hummingbirds of Louisiana Hummingbird Haven with Lona",
-   "channel": "Hummingbird Haven with Lona",
-   "channel_url": "https://www.youtube.com/@HummingbirdHavenwithLona",
-   "cid": "UC8vLqDTuTDABBepaW6_xgpA",
-   "viewers": 1,
-   "via": "search: hummingbird live cam",
-   "first_seen": "2026-12-29"
-  },
-  "KUNSikkNE-c": {
-   "title": "LIVE 4K Hummingbird Feeder Cam in Panama 🇵🇦 (Tropical Birds 24/7)",
-   "channel": "Panacam Tropical Camera",
-   "channel_url": "https://www.youtube.com/@PanacamTropicalCamera",
-   "cid": "UCb6HgD-7bU18Xo7b35CzO_w",
-   "viewers": 1,
-   "via": "search: hummingbird live cam",
-   "first_seen": "2027-01-01"
-  },
-  "sseZ9QPyG4E": {
-   "title": "LIVE Gray Seal Cam: Spine Tower View | explore.org",
+  "BJLZ0j5BPsk": {
+   "title": "LIVE Gray Seal Pupping Cam - Seal Island, Maine | explore.org",
    "channel": "Explore Whale Walrus & Seal Cams",
    "channel_url": "https://www.youtube.com/@ExploreWhalesWalrusesSeals",
    "cid": "UC5RV1g0fRYXfrt75hqvohKw",
@@ -1064,14 +866,32 @@
    "via": "search: seal live cam",
    "first_seen": "2026-12-10"
   },
-  "6WRsoxYDOC0": {
-   "title": "City of Valdez, Alaska Live Stream Cameras",
-   "channel": "City of Valdez, Alaska",
-   "channel_url": "https://www.youtube.com/@CityofValdezAlaska",
-   "cid": "UCDdKMhG5rebdT_PmpTdAm2w",
+  "QJe1tGI1EZc": {
+   "title": "Elephant Pan, Botswana | Live Wildlife Camera",
+   "channel": "Africam",
+   "channel_url": "https://www.youtube.com/@Africamvideos",
+   "cid": "UCuoNAKa3P0QR1Lw9QdpmoVg",
    "viewers": 1,
-   "via": "search: wolf live cam",
-   "first_seen": "2027-01-01"
+   "via": "search: elephant live cam",
+   "first_seen": "2026-10-22"
+  },
+  "jH3e5w4BWGA": {
+   "title": "LIVE from the Zambezi River | Tembo Plains Safari Cam",
+   "channel": "Africam",
+   "channel_url": "https://www.youtube.com/@Africamvideos",
+   "cid": "UCuoNAKa3P0QR1Lw9QdpmoVg",
+   "viewers": 1,
+   "via": "search: elephant live cam",
+   "first_seen": "2026-12-30"
+  },
+  "dXKCmOEq3ns": {
+   "title": "Jasmine the Tiger Cam at Turpentine Creek powered by EXPLORE.org",
+   "channel": "Explore Tiger & Kitten Cams",
+   "channel_url": "https://www.youtube.com/@ExploreCatsLionsTigers",
+   "cid": "UC6B91hbZkdiDjWdu00QCcew",
+   "viewers": 1,
+   "via": "search: tiger live cam",
+   "first_seen": "2026-10-20"
   },
   "w_x2eYNj7o8": {
    "title": "Live Tiger Webcam - Softi & Toph",
@@ -1082,41 +902,14 @@
    "via": "search: tiger live cam",
    "first_seen": "2026-12-26"
   },
-  "SoU45ppi2K0": {
-   "title": "Australian Wildlife Cam Live",
-   "channel": "Australian Wildlife Cam Live",
-   "channel_url": "https://www.youtube.com/@AustralianWildlifeCamLive",
-   "cid": "UC2fT5OsZ71PBA-jdq68DyWQ",
-   "viewers": 1,
-   "via": "search: koala live cam",
-   "first_seen": "2027-01-01"
-  },
-  "kiud1FX_zOY": {
-   "title": "The Cliffside Penguin Village　崖上のペンギン村LIVE 12/28 小諸市動物園",
-   "channel": "KOMORO ZOO 小諸市動物園　長野県小諸市",
-   "channel_url": "https://www.youtube.com/@KOMOROZOO",
-   "cid": "UCRs28y8_qHheJ_yPjZ37e-g",
-   "viewers": 1,
-   "via": "search: 動物園 ライブカメラ",
-   "first_seen": "2026-12-28"
-  },
-  "gtceN_4MZmw": {
-   "title": "【LIVE】アメリカマナティー《休館中の新屋島水族館より臨時配信中》NEWYASHIMAAQUARIUM　AMERICAN MANATEE　LIVE CAMERA",
-   "channel": "TSCテレビせとうち",
-   "channel_url": "https://www.youtube.com/@tsc2048",
-   "cid": "UCAzaZfwgfjYVRGn4S60xM6Q",
+  "g20xW-Z6DQQ": {
+   "title": "加茂水族館　混雑状況ライブカメラ",
+   "channel": "東北エプソンアクアリウムかもすい(加茂水族館)公式チャンネル",
+   "channel_url": "https://www.youtube.com/@JELLYFISHAQ",
+   "cid": "UCBaecD-r5iwKiqkMngdPN4w",
    "viewers": 1,
    "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2027-01-01"
-  },
-  "YhXWGJQtEQY": {
-   "title": "24/7 Live: Rhino Orphans at HESC | Watch Endangered Rhinos Up Close!",
-   "channel": "Africam Conservation",
-   "channel_url": "https://www.youtube.com/@AfricamConservation",
-   "cid": "UCgWh6X0Yop6k7X6ShWIBVsg",
-   "viewers": 1,
-   "via": "search: Tierpark live",
-   "first_seen": "2026-12-27"
+   "first_seen": "2026-12-30"
   },
   "2ZKR4Q1EOdk": {
    "title": "Storchennest Kolbermoor [LIVE🔴] Stork live",
@@ -1126,6 +919,15 @@
    "viewers": 1,
    "via": "search: Storchennest live",
    "first_seen": "2026-12-13"
+  },
+  "GZHyYzaKc6s": {
+   "title": "Storchennest-Hedeper",
+   "channel": "Martin Ernst",
+   "channel_url": "https://www.youtube.com/@mernst2533",
+   "cid": "UCzl3QJtZbvwEEd4FP_r7fxg",
+   "viewers": 1,
+   "via": "search: Storchennest live",
+   "first_seen": "2026-12-30"
   },
   "8DRsVKLC2co": {
    "title": "LIVE Wild Scarlet Macaws: High Canopy Feeder Cam | explore.org",
@@ -1145,28 +947,64 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "QF2ojZmSTWs": {
-   "title": "Guide Dogs Mobility Cam powered by EXPLORE.org",
-   "channel": "Explore Dogs",
-   "channel_url": "https://www.youtube.com/@ExploreDogs",
+  "m20bKZNdi98": {
+   "title": "LIVE Philippine Eagle - Wild Nest | Explore.org",
+   "channel": "Explore Live Nature Cams",
+   "channel_url": "https://www.youtube.com/@ExploreLiveNatureCams",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-23"
   },
-  "aWvHfzO3MMY": {
-   "title": "Kitten Rescue FeLV Room powered by EXPLORE.org",
-   "channel": "Explore Tiger & Kitten Cams",
-   "channel_url": "https://www.youtube.com/@ExploreCatsLionsTigers",
+  "BlpneEUfK-0": {
+   "title": "LIVE Whales & Seascape - Isla Tovita - Patagonia Azul Provincial Park, Chubut, Argentina.",
+   "channel": "Explore Whale Walrus & Seal Cams",
+   "channel_url": "https://www.youtube.com/@ExploreWhalesWalrusesSeals",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-26"
+  },
+  "ORNGtJ7WB_8": {
+   "title": "St. Augustine Lighthouse LIVE 24/7 | Florida",
+   "channel": "See St. Augustine",
+   "channel_url": "https://www.youtube.com/@seestaug",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
+  "epZP0VOirh0": {
+   "title": "Kalahari Salt Pan powered by EXPLORE.org",
+   "channel": "Explore Africa",
+   "channel_url": "https://www.youtube.com/@ExploreAfrica",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
+  },
+  "pZZst4BOpVI": {
+   "title": "Africam Naledi Cat-EYE powered by EXPLORE.org",
+   "channel": "Explore Africa",
+   "channel_url": "https://www.youtube.com/@ExploreAfrica",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-31"
+  },
   "hzt7mnCaYig": {
    "title": "Anacapa Ocean - Channel Islands National Park Cams powered by EXPLORE.org",
    "channel": "Explore Oceans",
    "channel_url": "https://www.youtube.com/@ExploreOceans",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-31"
+  },
+  "2oV4Sg0ZkTM": {
+   "title": "6 Live Birdcams | One Stream • Real Wildlife 24/7 – Charter Group Birdcams",
+   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
+   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
@@ -1181,24 +1019,6 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-29"
   },
-  "RMvIYKbff-s": {
-   "title": "Mount Diablo Cam powered by EXPLORE.org",
-   "channel": "Explore Northern Lights & Nature Meditation Cams",
-   "channel_url": "https://www.youtube.com/@ExploreZenDen",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-28"
-  },
-  "2sFs4U7F2-E": {
-   "title": "LIVE California Condor Sanctuary - Big Sur California | explore.org",
-   "channel": "Explore Owl Nests & California Condors",
-   "channel_url": "https://www.youtube.com/@ExploreOwlsandCondors",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
   "oDHhffUOgWM": {
    "title": "EarthCam Live:  Fort Myers, FL",
    "channel": "EarthCam",
@@ -1207,6 +1027,15 @@
    "viewers": 1,
    "via": "channel already in the zoo",
    "first_seen": "2026-12-29"
+  },
+  "WHve7zk9jds": {
+   "title": "EarthCam Live:  Spirit Lake, Iowa",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
   },
   "YeEMPcYCbgQ": {
    "title": "EarthCam Live:  Cayman Islands",
@@ -1217,32 +1046,41 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "yMEL8CL-Ky4": {
-   "title": "LIVE Giant Petrel Colony - Patagonia - Rewilding Argentina | explore.org",
-   "channel": "Explore Penguin & Puffin Cams",
-   "channel_url": "https://www.youtube.com/@ExplorePenguinsandPuffins",
+  "YhXWGJQtEQY": {
+   "title": "24/7 Live: Rhino Orphans at HESC | Watch Endangered Rhinos Up Close!",
+   "channel": "Africam Conservation",
+   "channel_url": "https://www.youtube.com/@AfricamConservation",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-27"
   },
-  "a83Y5shllLg": {
-   "title": "USS Bald Eagle Cam 4 - River view",
+  "E5T2eHM8tcI": {
+   "title": "Two Harbors Bald Eagle Cam powered by EXPLORE.org",
+   "channel": "Explore Eagle Nest Cams",
+   "channel_url": "https://www.youtube.com/@ExploreBirds",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-19"
+  },
+  "9njkml1oQRQ": {
+   "title": "U. S. Steel Bald Eagle Camera Live Stream - Cam 2 - USS nest with Monongahela River in background",
    "channel": "PixCams",
    "channel_url": "https://www.youtube.com/@PixCams",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-02"
   },
-  "uxzRXhKshow": {
-   "title": "USS Bald Eagle Cam 3",
+  "dDIfhPXn_-c": {
+   "title": "USS Bald Eagle Nest Cam - (Maz) (Sid) and (Hutch) have started their life journey CONGRATULATIONS!",
    "channel": "PixCams",
    "channel_url": "https://www.youtube.com/@PixCams",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
   "_gIf6CYeDG8": {
    "title": "Port Lincoln Osprey Live Stream WIDE",
@@ -1253,68 +1091,86 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "FwmMIzEoU-o": {
-   "title": "OBX Osprey Cam - PTZ Cam",
-   "channel": "OBX Osprey Cam",
-   "channel_url": "https://www.youtube.com/@obxospreycam",
+  "FhMFae-SZME": {
+   "title": "Red Squirrel feeder | RSPB Scotland Loch Leven",
+   "channel": "RSPB",
+   "channel_url": "https://www.youtube.com/@RSPBvideo",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "j1gKpKzdIjY": {
-   "title": "Peregrine Falcon Camera - Nest Box",
-   "channel": "Nebraska Game and Parks Commission",
-   "channel_url": "https://www.youtube.com/@NEGameAndParks",
+  "58taS8R6q08": {
+   "title": "C2 | Uhu Webcam 2 Ahr – EGE-Live-Stream – Bubo bubo / Eurasian Eagle-Owl",
+   "channel": "EGE – Gesellschaft zur Erhaltung der Eulen e.V.",
+   "channel_url": "https://www.youtube.com/@ege-eulen",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-02"
+  },
+  "VBSxPjy5sow": {
+   "title": "San Jose City Hall Peregrine Falcon Camera - Nest Box",
+   "channel": "City of San Jose, CA",
+   "channel_url": "https://www.youtube.com/@CityOfSanJoseCalifornia",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-22"
+  },
+  "LA0eX1GXnx0": {
+   "title": "Kentucky Equine Adoption Center - Mares and More powered by Explore.org",
+   "channel": "Explore Farm Life",
+   "channel_url": "https://www.youtube.com/@ExploreFarmLife",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-24"
+  },
+  "VEzzgtrvWrc": {
+   "title": "Animal spycam | Woody's Veilige Haven Texel | Honden | 24/7 Livestream",
+   "channel": "WoodysVeiligeHaven",
+   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-17"
+  },
+  "DUzHtkaCQI0": {
+   "title": "Animal spycam | Woody's Veilige Haven Texel Katten | Katten Speeltuin | 24/7 Livestream",
+   "channel": "WoodysVeiligeHaven",
+   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-02"
+  },
+  "Gx7ToOnsNEA": {
+   "title": "Animal spycam | Woody's Veilige Haven Texel | Hal",
+   "channel": "WoodysVeiligeHaven",
+   "channel_url": "https://www.youtube.com/@Woodysveiligehaven",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-01"
+  },
+  "Ho_ZUV41Py8": {
+   "title": "SqNest.Live 🔴24/7 200 squirrel auto-cameras live - no ads #SqNL-4of7",
+   "channel": "SquirrelNest Live",
+   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
    "first_seen": "2026-11-24"
   },
-  "reQogCuNqgA": {
-   "title": "Valley Power Plant peregrine falcon camera- Milwaukee, WI",
-   "channel": "We Energies",
-   "channel_url": "https://www.youtube.com/@WeEnergiesVideos",
+  "eoh3uirtDoc": {
+   "title": "🔴24/7 squirrel Shelly and babies born July 2025 #SqNL-6of6",
+   "channel": "SquirrelNest Live",
+   "channel_url": "https://www.youtube.com/@SquirrelNestLive",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
-  },
-  "B5I8GchAu5U": {
-   "title": "Prince and Friends - Kentucky Equine Adoption Center | explore.org",
-   "channel": "Explore Farm Life",
-   "channel_url": "https://www.youtube.com/@ExploreFarmLife",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "CvhjgMSzKWI": {
-   "title": "Live Farm Sanctuary Main Cow Barn and Pasture powered by EXPLORE.org",
-   "channel": "Explore Farm Life",
-   "channel_url": "https://www.youtube.com/@ExploreFarmLife",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-20"
-  },
-  "QGT6Nqrdwbk": {
-   "title": "【LIVE】伊豆急下田駅前",
-   "channel": "KTV12net /小林TV",
-   "channel_url": "https://www.youtube.com/@ktv12nettv87",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-28"
-  },
-  "rB_nzP76ktc": {
-   "title": "【LIVE】伊豆下田港",
-   "channel": "KTV12net /小林TV",
-   "channel_url": "https://www.youtube.com/@ktv12nettv87",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-11-20"
+   "first_seen": "2026-11-24"
   },
   "E7YophQDeg0": {
    "title": "🔴 Live【2026 海生館巨藻缸直播】NMMBA Kelp Forest Tank Live Cam | 台湾・ジャイアントケルプ水槽ライブ配信",
@@ -1325,33 +1181,6 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "c7XCdixGhSU": {
-   "title": "【360 4K Live】港邊即時看｜高雄流行音樂中心 高流 24H 全景即時影像 #Formosa360",
-   "channel": "Rogy360看見台灣",
-   "channel_url": "https://www.youtube.com/@Rogy360Taiwan",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "rIDGNawmeEM": {
-   "title": "Binnencamera torenvalk-kast",
-   "channel": "Flying2cloud-Nestkasten",
-   "channel_url": "https://www.youtube.com/@Flying2cloud-Holten",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "Lpok0zri0bk": {
-   "title": "LIVE 4K Nest Box Cam - Wildwald Vosswinkel",
-   "channel": "NatureTec",
-   "channel_url": "https://www.youtube.com/@NatureTec",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-26"
-  },
   "caO25rPhMOg": {
    "title": "Goose Pond Fish & Wildlife Area Visitor's Center Camera",
    "channel": "Indiana Department of Natural Resources",
@@ -1360,6 +1189,24 @@
    "viewers": 1,
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
+  },
+  "MchNXlFpYIM": {
+   "title": "LIVE Underwater Manatee-Cam at Blue Spring State Park | EXPLORE.org",
+   "channel": "Explore Manatee, River & Wetland Bird Cams",
+   "channel_url": "https://www.youtube.com/@ExploreManateesandRivers",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
+  },
+  "YOkiYpCm0eM": {
+   "title": "LIVE Above Water Manatee-Cam at Blue Spring State Park | EXPLORE.org",
+   "channel": "Explore Manatee, River & Wetland Bird Cams",
+   "channel_url": "https://www.youtube.com/@ExploreManateesandRivers",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
   },
   "nbF12irhVys": {
    "title": "LIVE Manatees at Homosassa Springs - Above Water Cam | explore.org",
@@ -1379,50 +1226,32 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "Uhw3A1UvjG8": {
-   "title": "Little Miami Conservancy Osprey Camera",
+  "ZXwT563tbf4": {
+   "title": "Állatkert Budapest szívében - Fóka medence ÉLŐ",
+   "channel": "Budapesti Állatkert",
+   "channel_url": "https://www.youtube.com/@budapestiallatkert24",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
+  },
+  "5C93_ZzJd1U": {
+   "title": "Little Miami Conservancy Bald Eagle Camera 2",
    "channel": "Little Miami Conservancy",
    "channel_url": "https://www.youtube.com/@LittleMiamiConservancy",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-30"
   },
-  "5KjEXLo4qS0": {
-   "title": "Little Miami Conservancy Bald Eagle Camera 4",
-   "channel": "Little Miami Conservancy",
-   "channel_url": "https://www.youtube.com/@LittleMiamiConservancy",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-29"
-  },
-  "Fw1pGq-eS_E": {
-   "title": "Blair Hill Inn, Moosehead Lake, Maine US",
+  "Qw9Ghtr8Mjk": {
+   "title": "Moose River inlet at Moosehead Lake, - Rockwood, Maine",
    "channel": "Boston and Maine Live",
    "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "M0bhzrVwwu4": {
-   "title": "Jordan Pond, Acadia National Park - Live",
-   "channel": "Boston and Maine Live",
-   "channel_url": "https://www.youtube.com/@BostonAndMaineLive",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "x8inAjfnTKQ": {
-   "title": "\"Outdoor Multi Cam\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
   "OZ0Wq4aG9G4": {
    "title": "\"Pond 2\" Raccoon Saloon",
@@ -1451,23 +1280,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "BpDavonVyjg": {
-   "title": "\"North Cam\" Raccoon Saloon",
+  "4CzBQSsuBpM": {
+   "title": "\"Porch Cam\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
    "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
-  },
-  "yYq7n5QRvwQ": {
-   "title": "\"Attic Cam\" Raccoon Saloon",
-   "channel": "Raccoon Saloon",
-   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-02"
   },
   "GtpKqxzX2VQ": {
    "title": "\"Playroom\" Raccoon Saloon",
@@ -1478,8 +1298,26 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "ULByIdVXGRY": {
-   "title": "\"Over Porch\" Raccoon Saloon",
+  "gASgVAu2Npw": {
+   "title": "\"PTZ Multi\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-31"
+  },
+  "1ebGqws8rWk": {
+   "title": "\"Behind Dresser\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-31"
+  },
+  "A0xbXiM4pjQ": {
+   "title": "\"Over Shed\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
    "channel_url": "https://www.youtube.com/@RaccoonSaloon",
    "cid": "",
@@ -1496,6 +1334,15 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
+  "KND6TT7I2sw": {
+   "title": "\"Upstairs\" Raccoon Saloon",
+   "channel": "Raccoon Saloon",
+   "channel_url": "https://www.youtube.com/@RaccoonSaloon",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-02"
+  },
   "pokX_RkYrcE": {
    "title": "\"Ceiling Cam\" Raccoon Saloon",
    "channel": "Raccoon Saloon",
@@ -1505,59 +1352,23 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "fl6wudmsprU": {
-   "title": "Flagstaff Landing - Flagstaff Lake - Eustis, ME",
-   "channel": "EustisME",
-   "channel_url": "https://www.youtube.com/@eustisme",
+  "UEKbeFKVUEg": {
+   "title": "🟢 GOMV.COM Oak Bluffs Circuit Ave Massachusetts Webcam",
+   "channel": "Go Martha's Vineyard",
+   "channel_url": "https://www.youtube.com/@gomv",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
-  "9VNoCV4eq2s": {
-   "title": "Eustis Ridge - Caldwell Farm - Eustis, Maine",
-   "channel": "EustisME",
-   "channel_url": "https://www.youtube.com/@eustisme",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "pCa3jQyQHso": {
-   "title": "Eustis Wildlife Cam - Porch View",
-   "channel": "EustisME",
-   "channel_url": "https://www.youtube.com/@eustisme",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "AorGWrn-vx8": {
-   "title": "🔴 Barn Owl Live 24/7 | Meet Buster | Peak District Owl Nest Box Cam with Sound",
+  "64CTnlr9Smo": {
+   "title": "🔴 Peak District Wildlife LIVE 24/7 | Inside a Whisky Barrel Nest Box with Sound | Meadow View Cam",
    "channel": "Barn Owl Live",
    "channel_url": "https://www.youtube.com/@BarnOwllive",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-23"
-  },
-  "OmR6-Jk0U34": {
-   "title": "5 LIVECAMS 01/01/27/| BUON ANNO! Wildlife Italy – Barn Owls, Kestrel | MCBI",
-   "channel": "L'universitá Della Natura",
-   "channel_url": "https://www.youtube.com/@universitadellanatura",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2027-01-01"
-  },
-  "RCWOWxOChLg": {
-   "title": "Live🦉Kerkuilen Bommelerwaard CAM.8-Nestcam",
-   "channel": "Joan",
-   "channel_url": "https://www.youtube.com/@Joan-NL",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-02"
   },
   "BolXhTW2y3Y": {
    "title": "Live🦉Steenuilen Bommelerwaard CAM.3-Buiten PTZ-1",
@@ -1568,32 +1379,32 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-28"
   },
-  "rkaxYplH4Yg": {
-   "title": "Live🦉Steenuilen Bommelerwaard CAM.6-Dak",
+  "z-lKSjkkbL4": {
+   "title": "Live🦉Steenuilen Bommelerwaard CAM.7-Buiten PTZ-2",
    "channel": "Joan",
    "channel_url": "https://www.youtube.com/@Joan-NL",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2026-10-14"
   },
-  "JEUey0j3uNU": {
-   "title": "Live🦉Steenuilen Bommelerwaard CAM.4-Voorportaal",
+  "bWahKb8_i-g": {
+   "title": "Live🦉Steenuilen Bommelerwaard CAM.2-Nok",
    "channel": "Joan",
    "channel_url": "https://www.youtube.com/@Joan-NL",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-29"
+   "first_seen": "2027-01-02"
   },
-  "FHBBarIBDrM": {
-   "title": "Live🦉Steenuilen Bommelerwaard CAM.1-Nest",
-   "channel": "Joan",
-   "channel_url": "https://www.youtube.com/@Joan-NL",
+  "0_Q0YJOaiu8": {
+   "title": "Faucons UdeM - Caméra 3",
+   "channel": "Faucons UdeM",
+   "channel_url": "https://www.youtube.com/@FauconsUdeM",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2026-12-26"
   },
   "5KreuChhuwY": {
    "title": "Faucons UdeM - Caméra 4",
@@ -1604,17 +1415,26 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "ziG9Ky_5B3g": {
-   "title": "Faucons UdeM - Caméra 1",
-   "channel": "Faucons UdeM",
-   "channel_url": "https://www.youtube.com/@FauconsUdeM",
+  "Hpqwq4ImdyQ": {
+   "title": "Kozubszczyzna - Gniazdo na brzozie",
+   "channel": "WorldCam",
+   "channel_url": "https://www.youtube.com/@kameryinternetowe",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-02"
   },
   "VlsIIyzQH_w": {
    "title": "Trutnov - vrchol Šibeník (Gablenz) | Live webcam (TEST)",
+   "channel": "HD internet s.r.o.",
+   "channel_url": "https://www.youtube.com/@HDinternetsro",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2027-01-01"
+  },
+  "vsXevNpyb5c": {
+   "title": "Černá hora - LD Hofmanky Express | Live Webcam",
    "channel": "HD internet s.r.o.",
    "channel_url": "https://www.youtube.com/@HDinternetsro",
    "cid": "",
@@ -1631,19 +1451,28 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-22"
   },
-  "x40rfRAEXBg": {
-   "title": "Žacléř - Rýchorské náměstí | Live Webcam",
+  "3sBvUltXT8M": {
+   "title": "Trutnovský kostel - SZ směr | Live Webcam",
    "channel": "HD internet s.r.o.",
    "channel_url": "https://www.youtube.com/@HDinternetsro",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-29"
+   "first_seen": "2027-01-01"
   },
-  "3sBvUltXT8M": {
-   "title": "Trutnovský kostel - SZ směr | Live Webcam",
+  "dnPinTdkuxA": {
+   "title": "Živě z čapího hnízda na pivovarském komíně v Trutnově",
    "channel": "HD internet s.r.o.",
    "channel_url": "https://www.youtube.com/@HDinternetsro",
+   "cid": "",
+   "viewers": 1,
+   "via": "channel already in the zoo",
+   "first_seen": "2026-12-20"
+  },
+  "tDl3LozlkDc": {
+   "title": "3️⃣ 保護猫たちの見守りカメラ《左ジョイントケージ》【里親さま募集】｜保護ねこの家 24時間ライブ配信",
+   "channel": "保護ねこの家",
+   "channel_url": "https://www.youtube.com/@SNS",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
@@ -1667,14 +1496,14 @@
    "via": "channel already in the zoo",
    "first_seen": "2026-12-31"
   },
-  "Aw34G6-pAJo": {
-   "title": "Lechuza común · [Interior] · Reserva Natural Riet Vell · 🔴DIRECTO Delta del Ebro",
+  "-cgrK4BlDAY": {
+   "title": "🔴 Aves en DIRECTO - Reserva Ornitológica Riet Vell, Delta del Ebro",
    "channel": "SEOBirdLife",
    "channel_url": "https://www.youtube.com/@seobirdlife",
    "cid": "",
    "viewers": 1,
    "via": "channel already in the zoo",
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-09"
   },
   "n_1aiQj67TA": {
    "title": "NIDO DE ÁGUILA PESCADORA - P.N. Archipiélago de Cabrera - 🔴 DIRECTO - LIVE Osprey Spain",
@@ -1685,33 +1514,6 @@
    "via": "channel already in the zoo",
    "first_seen": "2027-01-01"
   },
-  "um6SLoR76hk": {
-   "title": "Kisatchie National Forest E-3 Canopy Cam, Alex II and Andria III",
-   "channel": "bald eagle",
-   "channel_url": "https://www.youtube.com/@KNFcams",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-23"
-  },
-  "oxqGeUz-o-A": {
-   "title": "LIVE 24/7: Swakopmund Jetty 1905 | Namib Desert views from Namibia",
-   "channel": "Namibia LiveStream | Discover Namibia",
-   "channel_url": "https://www.youtube.com/@NamibiaWild",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-30"
-  },
-  "8AtRJpORh5A": {
-   "title": "Osprey Nest Cam LIVE 2K | Felix & Margareet | Central Florida",
-   "channel": "SuperBeaks",
-   "channel_url": "https://www.youtube.com/@SuperBeaks",
-   "cid": "",
-   "viewers": 1,
-   "via": "channel already in the zoo",
-   "first_seen": "2026-12-29"
-  },
   "Zi9fTj0fmUw": {
    "title": "Cincinnati Zoo Giraffe - Outdoor",
    "channel": "The Cincinnati Zoo & Botanical Garden",
@@ -1720,15 +1522,6 @@
    "viewers": null,
    "via": "search: zoo live cam",
    "first_seen": "2026-10-15"
-  },
-  "buygJE1M4bM": {
-   "title": "Zoo Atlanta's PandaCam",
-   "channel": "Zoo Atlanta",
-   "channel_url": "https://www.youtube.com/@ZooAtlanta",
-   "cid": "UCh1d5bkhX3DGMgBFOQtl5Sw",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-30"
   },
   "2IYnyd_BNX4": {
    "title": "Live African Penguins at New England Aquarium | Watch Penguins in Real Time",
@@ -1739,14 +1532,14 @@
    "via": "search: zoo live cam",
    "first_seen": "2026-11-05"
   },
-  "XELu3xr35aY": {
-   "title": "Animal Ambassador 24/7 Live Cams - Alveus Sanctuary",
-   "channel": "Alveus",
-   "channel_url": "https://www.youtube.com/@Alveus",
-   "cid": "UCbJ-1yM55NHrR1GS9hhPuvg",
+  "_BA6s97BFQg": {
+   "title": "Hippo Cove Training Wall Live Cam",
+   "channel": "The Cincinnati Zoo & Botanical Garden",
+   "channel_url": "https://www.youtube.com/@cincinnatizoo",
+   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
    "viewers": null,
    "via": "search: zoo live cam",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-12-30"
   },
   "2PYRm4vIwN0": {
    "title": "Cincinnati Zoo Lion Cam",
@@ -1757,188 +1550,53 @@
    "via": "search: zoo live cam",
    "first_seen": "2026-10-18"
   },
-  "_BA6s97BFQg": {
-   "title": "Hippo Cove Training Wall Live Cam",
-   "channel": "The Cincinnati Zoo & Botanical Garden",
-   "channel_url": "https://www.youtube.com/@cincinnatizoo",
-   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
+  "buygJE1M4bM": {
+   "title": "Zoo Atlanta's PandaCam",
+   "channel": "Zoo Atlanta",
+   "channel_url": "https://www.youtube.com/@ZooAtlanta",
+   "cid": "UCh1d5bkhX3DGMgBFOQtl5Sw",
    "viewers": null,
    "via": "search: zoo live cam",
    "first_seen": "2026-12-30"
   },
-  "Sr_quFooKEs": {
-   "title": "Hippo Cove Front Live Cam",
-   "channel": "The Cincinnati Zoo & Botanical Garden",
-   "channel_url": "https://www.youtube.com/@cincinnatizoo",
-   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
+  "XELu3xr35aY": {
+   "title": "Animal Ambassador 24/7 Live Cams - Alveus Sanctuary",
+   "channel": "Alveus",
+   "channel_url": "https://www.youtube.com/@Alveus",
+   "cid": "UCbJ-1yM55NHrR1GS9hhPuvg",
    "viewers": null,
    "via": "search: zoo live cam",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-26"
   },
-  "zL68biE6wAs": {
-   "title": "Live Moon Jelly Cam | Monterey Bay Aquarium",
-   "channel": "Monterey Bay Aquarium",
-   "channel_url": "https://www.youtube.com/@MontereyBayAquarium",
-   "cid": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-16"
-  },
-  "T470ME3hw1c": {
-   "title": "Elephant Trek Live Cam",
-   "channel": "The Cincinnati Zoo & Botanical Garden",
-   "channel_url": "https://www.youtube.com/@cincinnatizoo",
-   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-13"
-  },
-  "-VfIE3__PR0": {
-   "title": "Sea Otter Habitat Live Cam",
-   "channel": "The Cincinnati Zoo & Botanical Garden",
-   "channel_url": "https://www.youtube.com/@cincinnatizoo",
-   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-11-13"
-  },
-  "JOMP7iuVvRk": {
-   "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC",
-   "channel": "EarthCam",
-   "channel_url": "https://www.youtube.com/@earthcam",
-   "cid": "UC6qrG3W8SMK0jior2olka3g",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-11-28"
-  },
-  "N2wG2vub7mg": {
-   "title": "Mars the Baby Hippo Live Cam",
-   "channel": "Tanganyika Wildlife Park",
-   "channel_url": "https://www.youtube.com/@TanganyikaWildlifePark",
-   "cid": "UC3UnW1hkT_3J-rDsjMdgsLg",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-15"
-  },
-  "jRyAwGkvQec": {
-   "title": "GaiaZOO - Meekijken in het gorillaverblijf",
-   "channel": "GaiaZOO",
-   "channel_url": "https://www.youtube.com/@GaiaZOO",
-   "cid": "UCei4MfZb21Wgiq9XQGgvkxw",
+  "6f-D2AjeEi0": {
+   "title": "LIVE American Barn Owl Florida Cam 2| The Charter Group of Wildlife Ecology| University of Florida",
+   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
+   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
+   "cid": "UCzbydNAcB7jeJGssRFb_dCA",
    "viewers": null,
    "via": "search: zoo live cam",
    "first_seen": "2026-10-21"
   },
-  "_5xTCu9be-k": {
+  "iYd0OCHWQWo": {
    "title": "Wildlife Rescue of Dade County Eagle Nest Cam",
    "channel": "Wildlife Rescue of Dade County",
    "channel_url": "https://www.youtube.com/@wildliferescueofdadecounty",
    "cid": "UCtMr9ZgraacKwDyBhA_FbqQ",
    "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-25"
+   "via": "search: wildlife live cam",
+   "first_seen": "2027-01-02"
   },
-  "EbdnE0I_Aoo": {
-   "title": "Live Wildlife Camera at Nimali Tarangire | Private Conservancy, Tanzania",
-   "channel": "Africam",
-   "channel_url": "https://www.youtube.com/@Africamvideos",
-   "cid": "UCuoNAKa3P0QR1Lw9QdpmoVg",
+  "JEvAKgSY3II": {
+   "title": "🔴 LIVE: Wonders of the Animal Kingdom | 24/7 Wildlife Marathon | Nat Geo Animals",
+   "channel": "Nat Geo Animals",
+   "channel_url": "https://www.youtube.com/@NatGeoAnimals",
+   "cid": "UCDPk9MG2RexnOMGTD-YnSnA",
    "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-10-15"
-  },
-  "pe4xqyzhrK8": {
-   "title": "1 Eaglet, 1 Egg | Winter Park Eagle Cam - Side Fixed Cam",
-   "channel": "Winter Park Eagle Cam",
-   "channel_url": "https://www.youtube.com/@WinterParkEagleCam",
-   "cid": "UC51tfMdZhBpyEUP_uWOC-ZA",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-10-14"
-  },
-  "HfgIFGbdGJ0": {
-   "title": "Happy New Year! - earthTV®",
-   "channel": "earthTV",
-   "channel_url": "https://www.youtube.com/@earthTV",
-   "cid": "UCRuyAVeVd7oUwh0LWmxxBBQ",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "YGD4JppXDD8": {
-   "title": "Homosassa Underwater Manatee Camera",
-   "channel": "adoptamanatee",
-   "channel_url": "https://www.youtube.com/@adoptamanatee",
-   "cid": "UCTSa1WxrNvaiXBaErL3Vyrw",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "ZmniSmZfcR4": {
-   "title": "🔴 Bird Feeder Cam 24/7 | Non-Stop Action | Cardinals, Blue Jays & More",
-   "channel": "Nashville Bird Cam Extra",
-   "channel_url": "https://www.youtube.com/@NashvilleBirdCamExtra",
-   "cid": "UCdjfOjtgn3WNP7vdE-fJndw",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-10"
-  },
-  "hm9iAviOZ20": {
-   "title": "Surfline TV | LIVE Surf Cams 24/7",
-   "channel": "Surfline",
-   "channel_url": "https://www.youtube.com/@Surfline",
-   "cid": "UC4i3-yfVazfuqwoz71T79Sw",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "cvP_F-c2Upw": {
-   "title": "The Rooftop Bar | Oceanside, CA | San Diego Web Cam",
-   "channel": "San Diego Web Cam",
-   "channel_url": "https://www.youtube.com/@SanDiegoWebCam",
-   "cid": "UC88QpAaX8sdqm1fWYSjzbSQ",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "28U-t3fA9ks": {
-   "title": "🚢 Handelskade | Curacao World Heritage | LIVE Cam",
-   "channel": "SHOWME Caribbean",
-   "channel_url": "https://www.youtube.com/@SHOWMECaribbean",
-   "cid": "UCRjMuOBDCfSsCNIe2p0_tdg",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-10-14"
-  },
-  "XiEHlD9viro": {
-   "title": "LIVE Griffon Vulture Nest Israel CAM|Israel Nat. and Parks Auth|The Charter Group of Wild. Eco",
-   "channel": "Charter Wildlife Cams",
-   "channel_url": "https://www.youtube.com/@CharterWildlifeCams",
-   "cid": "UCPg9n8m6dycxSnqm8zgo_zA",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "DZMtBcuS890": {
-   "title": "wwwonezoo Lake Erie Live Cam 🌅 Waves, Wildlife, Sunsets over Canada & Sunrise over Buffalo NY |",
-   "channel": "OneZoo",
-   "channel_url": "https://www.youtube.com/@OneZooZookeeper",
-   "cid": "UCHI8uI-Wtf-K_ZI1pduaq8w",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2027-01-01"
-  },
-  "pZZst4BOpVI": {
-   "title": "Africam Naledi Cat-EYE powered by EXPLORE.org",
-   "channel": "Explore Africa",
-   "channel_url": "https://www.youtube.com/@ExploreAfrica",
-   "cid": "UCiGOIXjFqy5_mUNxQNOMfHw",
-   "viewers": null,
-   "via": "search: zoo live cam",
-   "first_seen": "2026-12-31"
+   "via": "search: wildlife live cam",
+   "first_seen": "2027-01-02"
   },
   "ADIMaoywNuw": {
-   "title": "1 Eaglet, 1 Egg | Winter Park Eagle Cam | Overhead Cam | Chat Enabled",
+   "title": "1 Eaglet | Winter Park Eagle Cam | Overhead Cam | Chat Enabled",
    "channel": "Winter Park Eagle Cam",
    "channel_url": "https://www.youtube.com/@WinterParkEagleCam",
    "cid": "UC51tfMdZhBpyEUP_uWOC-ZA",
@@ -1955,23 +1613,14 @@
    "via": "search: waterhole live cam",
    "first_seen": "2026-11-17"
   },
-  "ItdXaWUVF48": {
-   "title": "Africam Rosie's Pan powered by EXPLORE.org",
-   "channel": "Explore Africa",
-   "channel_url": "https://www.youtube.com/@ExploreAfrica",
-   "cid": "UCiGOIXjFqy5_mUNxQNOMfHw",
+  "mNxI6aPshXk": {
+   "title": "Majete Wildlife Reserve LIVE - Auto-Switches to the Action",
+   "channel": "Pix African Cams",
+   "channel_url": "https://www.youtube.com/@PixAfricanCams",
+   "cid": "UCJp-n4gTHgv1bLTOjOtautQ",
    "viewers": null,
    "via": "search: waterhole live cam",
-   "first_seen": "2026-11-22"
-  },
-  "dF6frKSZZU8": {
-   "title": "LIVE Arctic Tundra: Cape South - Wapusk National Park | explore.org",
-   "channel": "Explore Panda and Polar Bear Cams",
-   "channel_url": "https://www.youtube.com/@ExplorePandasandPolarBears",
-   "cid": "UCQI1rdPytw4jDAjwqXVSgfA",
-   "viewers": null,
-   "via": "search: panda live cam",
-   "first_seen": "2026-10-19"
+   "first_seen": "2026-12-22"
   },
   "_20XtsQ_t2Y": {
    "title": "Trevor-Lovejoy Zoo Red Panda Nest",
@@ -1991,6 +1640,15 @@
    "via": "search: panda live cam",
    "first_seen": "2026-12-18"
   },
+  "dF6frKSZZU8": {
+   "title": "LIVE Arctic Tundra: Cape South - Wapusk National Park | explore.org",
+   "channel": "Explore Panda and Polar Bear Cams",
+   "channel_url": "https://www.youtube.com/@ExplorePandasandPolarBears",
+   "cid": "UCQI1rdPytw4jDAjwqXVSgfA",
+   "viewers": null,
+   "via": "search: bear cam live",
+   "first_seen": "2026-10-19"
+  },
   "Fc5csKkfrYA": {
    "title": "Live Bear Cam",
    "channel": "Dauset Trails Nature Center",
@@ -2009,24 +1667,6 @@
    "via": "search: bear cam live",
    "first_seen": "2026-12-30"
   },
-  "gd13j8yCh6c": {
-   "title": "Socalmountains.com Goldmine Mountain (Big Bear) Live Streaming Cam",
-   "channel": "Socalmountains",
-   "channel_url": "https://www.youtube.com/@socalmountains1803",
-   "cid": "UCUyHh9bRlaPmQPuZ8B4Mt8A",
-   "viewers": null,
-   "via": "search: bear cam live",
-   "first_seen": "2027-01-01"
-  },
-  "mfm9cjg6Khw": {
-   "title": "LIVE Naknek River Cam - Katmai National Park | explore.org",
-   "channel": "Explore Manatee, River & Wetland Bird Cams",
-   "channel_url": "https://www.youtube.com/@ExploreManateesandRivers",
-   "cid": "UC7q505iPfTehVJUDYEm1jWw",
-   "viewers": null,
-   "via": "search: bear cam live",
-   "first_seen": "2026-10-19"
-  },
   "xCLTpcx9aO8": {
    "title": "The Best 4K Aquarium - Dive Into The Mesmerizing Underwater Realm, Sea Jellyfish, Coral Reefs",
    "channel": "4K Ocean World",
@@ -2035,15 +1675,6 @@
    "viewers": null,
    "via": "search: aquarium live cam",
    "first_seen": "2026-12-15"
-  },
-  "lVtgEDphRkg": {
-   "title": "Live Blacktip Reef Cam | National Aquarium",
-   "channel": "National Aquarium",
-   "channel_url": "https://www.youtube.com/@nationalaquarium",
-   "cid": "UCR0Y7aSZyj1QScYCMMHVgAA",
-   "viewers": null,
-   "via": "search: aquarium live cam",
-   "first_seen": "2027-01-01"
   },
   "nd_ildQK6wc": {
    "title": "🐠 Peaceful 4K Aquarium Ambience (LIVE 24/7) | Real Water Flow & Colorful Marine Life",
@@ -2054,14 +1685,32 @@
    "via": "search: aquarium live cam",
    "first_seen": "2026-11-21"
   },
-  "SY-YNsj-oCY": {
-   "title": "LIVE Penguin Nest 2- Patagonia - Rewilding Argentina | explore.org",
+  "lVtgEDphRkg": {
+   "title": "Live Blacktip Reef Cam | National Aquarium",
+   "channel": "National Aquarium",
+   "channel_url": "https://www.youtube.com/@nationalaquarium",
+   "cid": "UCR0Y7aSZyj1QScYCMMHVgAA",
+   "viewers": null,
+   "via": "search: aquarium live cam",
+   "first_seen": "2027-01-01"
+  },
+  "zL68biE6wAs": {
+   "title": "Live Moon Jelly Cam | Monterey Bay Aquarium",
+   "channel": "Monterey Bay Aquarium",
+   "channel_url": "https://www.youtube.com/@MontereyBayAquarium",
+   "cid": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
+   "viewers": null,
+   "via": "search: aquarium live cam",
+   "first_seen": "2026-12-16"
+  },
+  "3N-G4VkKN8A": {
+   "title": "LIVE Penguin Nest - Patagonia - Rewilding Argentina | explore.org",
    "channel": "Explore Penguin & Puffin Cams",
    "channel_url": "https://www.youtube.com/@ExplorePenguinsandPuffins",
    "cid": "UCQpqwndsfuLig9BRo88AD_g",
    "viewers": null,
    "via": "search: penguin cam live",
-   "first_seen": "2026-10-27"
+   "first_seen": "2026-11-22"
   },
   "mrJ4JF2MovU": {
    "title": "LIVE Magellanic Penguin Colony - Isla Tova - Patagonia Azul Provincial Park, Chubut, Argentina.",
@@ -2072,23 +1721,14 @@
    "via": "search: penguin cam live",
    "first_seen": "2026-11-26"
   },
-  "tkh8PmqHEdA": {
-   "title": "Live Penguin Cam (Colony View) | California Academy of Sciences",
-   "channel": "California Academy of Sciences",
-   "channel_url": "https://www.youtube.com/@calacademy",
-   "cid": "UCZvXaNYIcapCEcaJe_2cP7A",
-   "viewers": null,
-   "via": "search: penguin cam live",
-   "first_seen": "2026-11-06"
-  },
-  "3N-G4VkKN8A": {
-   "title": "LIVE Penguin Nest - Patagonia - Rewilding Argentina | explore.org",
+  "SY-YNsj-oCY": {
+   "title": "LIVE Penguin Nest 2- Patagonia - Rewilding Argentina | explore.org",
    "channel": "Explore Penguin & Puffin Cams",
    "channel_url": "https://www.youtube.com/@ExplorePenguinsandPuffins",
    "cid": "UCQpqwndsfuLig9BRo88AD_g",
    "viewers": null,
    "via": "search: penguin cam live",
-   "first_seen": "2026-11-22"
+   "first_seen": "2026-10-27"
   },
   "xtbpVRKCEsY": {
    "title": "Burnie Penguin Centre Live Stream",
@@ -2108,32 +1748,14 @@
    "via": "search: penguin cam live",
    "first_seen": "2027-01-01"
   },
-  "Tx_qNufDp6A": {
-   "title": "1 Eaglet, 1 Egg | Winter Park Eagle Cam | PTZ",
-   "channel": "Winter Park Eagle Cam",
-   "channel_url": "https://www.youtube.com/@WinterParkEagleCam",
-   "cid": "UC51tfMdZhBpyEUP_uWOC-ZA",
+  "AnwOM-LpKPk": {
+   "title": "Wildlife Rescue of Dade County Eagle Nest Top Cam",
+   "channel": "Wildlife Rescue of Dade County",
+   "channel_url": "https://www.youtube.com/@wildliferescueofdadecounty",
+   "cid": "UCtMr9ZgraacKwDyBhA_FbqQ",
    "viewers": null,
    "via": "search: eagle nest live cam",
-   "first_seen": "2026-12-14"
-  },
-  "_NtunEnecLk": {
-   "title": "Bald Eagle Nest LIVE Stream 1 🦅 Harry & Harriet | Traverse City, MI",
-   "channel": "Great Lakes Bald Eagle Cam",
-   "channel_url": "https://www.youtube.com/@GreatLakesBaldEagleCam",
-   "cid": "UCob_chLKvtrcg8KE-KpQiig",
-   "viewers": null,
-   "via": "search: eagle nest live cam",
-   "first_seen": "2026-12-28"
-  },
-  "_xhLV-TJpd8": {
-   "title": "LIVE Black Eagle Nest Cam: South Africa - Africam | explore.org",
-   "channel": "Explore Eagle Nest Cams",
-   "channel_url": "https://www.youtube.com/@ExploreBirds",
-   "cid": "UC8NnosPOvXnm0O1u5YnLQiw",
-   "viewers": null,
-   "via": "search: eagle nest live cam",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
   "JfPN4kwPgGM": {
    "title": "Eagle Tower Camera 1",
@@ -2144,23 +1766,68 @@
    "via": "search: eagle nest live cam",
    "first_seen": "2026-12-26"
   },
-  "LWYBNX02Q-A": {
-   "title": "Sea-EagleCAM4 Live Stream",
-   "channel": "Sea-EagleCAM4",
-   "channel_url": "https://www.youtube.com/@SeaEagleCAM4",
-   "cid": "UCZss13TJZLtZ0ones3HpYMQ",
+  "_NtunEnecLk": {
+   "title": "Bald Eagle Nest LIVE Stream 1 🦅 Harry & Harriet | Traverse City, MI",
+   "channel": "Great Lakes Bald Eagle Cam",
+   "channel_url": "https://www.youtube.com/@GreatLakesBaldEagleCam",
+   "cid": "UCob_chLKvtrcg8KE-KpQiig",
+   "viewers": null,
+   "via": "search: eagle nest live cam",
+   "first_seen": "2026-12-28"
+  },
+  "pe4xqyzhrK8": {
+   "title": "1 Eaglet | Winter Park Eagle Cam - Side Fixed Cam",
+   "channel": "Winter Park Eagle Cam",
+   "channel_url": "https://www.youtube.com/@WinterParkEagleCam",
+   "cid": "UC51tfMdZhBpyEUP_uWOC-ZA",
+   "viewers": null,
+   "via": "search: eagle nest live cam",
+   "first_seen": "2026-10-14"
+  },
+  "I1uEcxswdYw": {
+   "title": "Eagle Nest Live Texas 🦅 cam #1 (Nest)",
+   "channel": "Eagle Nest Live Texas 🦅",
+   "channel_url": "https://www.youtube.com/@EagleNestLiveTexas",
+   "cid": "UCZ2OZ8-Sdu-SC8-GgqmSVdA",
    "viewers": null,
    "via": "search: eagle nest live cam",
    "first_seen": "2027-01-01"
   },
-  "ngoZMdZ_jeA": {
-   "title": "Live  Kings River Eagle Cam | Explore.org",
+  "Tx_qNufDp6A": {
+   "title": "1 Eaglet | Winter Park Eagle Cam | PTZ",
+   "channel": "Winter Park Eagle Cam",
+   "channel_url": "https://www.youtube.com/@WinterParkEagleCam",
+   "cid": "UC51tfMdZhBpyEUP_uWOC-ZA",
+   "viewers": null,
+   "via": "search: eagle nest live cam",
+   "first_seen": "2026-12-14"
+  },
+  "7OFQQuyryTo": {
+   "title": "NCTC Eagle Nest: Camera 2",
+   "channel": "U.S. Fish & Wildlife Service",
+   "channel_url": "https://www.youtube.com/@usfws",
+   "cid": "UCMqPAPfBGsDMs2UiD-5Tbbg",
+   "viewers": null,
+   "via": "search: eagle nest live cam",
+   "first_seen": "2027-01-02"
+  },
+  "_xhLV-TJpd8": {
+   "title": "LIVE Black Eagle Nest Cam: South Africa - Africam | explore.org",
    "channel": "Explore Eagle Nest Cams",
    "channel_url": "https://www.youtube.com/@ExploreBirds",
    "cid": "UC8NnosPOvXnm0O1u5YnLQiw",
    "viewers": null,
    "via": "search: eagle nest live cam",
-   "first_seen": "2026-11-09"
+   "first_seen": "2027-01-01"
+  },
+  "NYS3_zhjIvM": {
+   "title": "Bald Eagle Nest Cam LIVE 4K | Duke & Dolly | Central Florida",
+   "channel": "SuperBeaks",
+   "channel_url": "https://www.youtube.com/@SuperBeaks",
+   "cid": "UC1C9wcqMqP7QOmYLSqDJRLw",
+   "viewers": null,
+   "via": "search: eagle nest live cam",
+   "first_seen": "2027-01-02"
   },
   "J7HO0dkkomE": {
    "title": "Hellgate Ospreys Nest Cam | Cornell Lab | University of Montana",
@@ -2189,14 +1856,14 @@
    "via": "search: osprey cam live",
    "first_seen": "2026-12-30"
   },
-  "M9pA4F7J1Go": {
-   "title": "LIVE Osprey Nest - Chesapeake Conservancy | explore.org",
+  "z-eGhnlggLI": {
+   "title": "LIVE Audubon Boat House Osprey Nest | explore.org",
    "channel": "Explore Osprey & Peregrine Falcon Cams",
    "channel_url": "https://www.youtube.com/@ExploreOspreyandFalcons",
    "cid": "UCv0In2Sw_YabIhMHHOoTSkA",
    "viewers": null,
    "via": "search: osprey cam live",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   "wvMpfakfBXU": {
    "title": "Soundside Osprey Cam",
@@ -2207,15 +1874,6 @@
    "via": "search: osprey cam live",
    "first_seen": "2027-01-01"
   },
-  "z-eGhnlggLI": {
-   "title": "LIVE Audubon Boat House Osprey Nest | explore.org",
-   "channel": "Explore Osprey & Peregrine Falcon Cams",
-   "channel_url": "https://www.youtube.com/@ExploreOspreyandFalcons",
-   "cid": "UCv0In2Sw_YabIhMHHOoTSkA",
-   "viewers": null,
-   "via": "search: osprey cam live",
-   "first_seen": "2026-12-31"
-  },
   "KwgZLW9_2jQ": {
    "title": "Live Owl Cam Season 7",
    "channel": "Live Owl Camera",
@@ -2224,33 +1882,6 @@
    "viewers": null,
    "via": "search: owl cam live",
    "first_seen": "2026-12-25"
-  },
-  "6f-D2AjeEi0": {
-   "title": "LIVE American Barn Owl Florida Cam 2| The Charter Group of Wildlife Ecology| University of Florida",
-   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
-   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
-   "cid": "UCzbydNAcB7jeJGssRFb_dCA",
-   "viewers": null,
-   "via": "search: owl cam live",
-   "first_seen": "2026-10-21"
-  },
-  "uNwirazDdHg": {
-   "title": "LIVE Long-Eared Owl Roost Cam -Montana - Owl Research Institute | explore.org",
-   "channel": "Explore Owl Nests & California Condors",
-   "channel_url": "https://www.youtube.com/@ExploreOwlsandCondors",
-   "cid": "UCj4hEwVyYXppFFh5P_Hp_Jw",
-   "viewers": null,
-   "via": "search: owl cam live",
-   "first_seen": "2027-01-01"
-  },
-  "u_4FJ4M7gGE": {
-   "title": "LIVE Barn Owl/Pigeon Israel Cam 2| תנשמת | The Charter Group of Wildlife Ecology",
-   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
-   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
-   "cid": "UCzbydNAcB7jeJGssRFb_dCA",
-   "viewers": null,
-   "via": "search: owl cam live",
-   "first_seen": "2027-01-01"
   },
   "FefBhyyUo60": {
    "title": "LIVE Barn Owl/ Pigeon Israel 4K Cam 1| WBAIS GAIA |The Charter Group of Wildlife Ecology",
@@ -2261,11 +1892,20 @@
    "via": "search: owl cam live",
    "first_seen": "2026-12-15"
   },
-  "d-jeLAzjsww": {
-   "title": "🦉 Owl Live Cam | 24/7 Live Owl Nest Box | Temecula Valley, California",
-   "channel": "Owl Live Cam",
-   "channel_url": "https://www.youtube.com/@OwlLiveCam",
-   "cid": "UC4N6vtcBbcc9BZlHagF_VRg",
+  "3BZ-rgidYyU": {
+   "title": "🆕 NOVEDAD 🆕 Lechuza común · [Exterior] · Reserva Natural Riet Vell -🔴DIRECTO Delta del Ebro",
+   "channel": "SEOBirdLife",
+   "channel_url": "https://www.youtube.com/@seobirdlife",
+   "cid": "UCg6OElsAGYmkuSySkZpaNGw",
+   "viewers": null,
+   "via": "search: owl cam live",
+   "first_seen": "2026-12-09"
+  },
+  "uNwirazDdHg": {
+   "title": "LIVE Long-Eared Owl Roost Cam -Montana - Owl Research Institute | explore.org",
+   "channel": "Explore Owl Nests & California Condors",
+   "channel_url": "https://www.youtube.com/@ExploreOwlsandCondors",
+   "cid": "UCj4hEwVyYXppFFh5P_Hp_Jw",
    "viewers": null,
    "via": "search: owl cam live",
    "first_seen": "2027-01-01"
@@ -2279,23 +1919,23 @@
    "via": "search: owl cam live",
    "first_seen": "2027-01-01"
   },
-  "y2wUAK1yvQE": {
-   "title": "The Wakefield Peregrine Project - Live Spire Cam",
-   "channel": "Wakefield Peregrines",
-   "channel_url": "https://www.youtube.com/@wakefieldperegrines1614",
-   "cid": "UCpVaKjo5ISas-o6Hiy-HVMg",
+  "u_4FJ4M7gGE": {
+   "title": "LIVE Barn Owl/Pigeon Israel Cam 2| תנשמת | The Charter Group of Wildlife Ecology",
+   "channel": "Charter Group Birdcams ציפורים אונליין קבוצת צ'רטר",
+   "channel_url": "https://www.youtube.com/@CharterGroupBirdcams",
+   "cid": "UCzbydNAcB7jeJGssRFb_dCA",
    "viewers": null,
-   "via": "search: falcon cam live",
+   "via": "search: owl cam live",
    "first_seen": "2027-01-01"
   },
-  "VBSxPjy5sow": {
-   "title": "San Jose City Hall Peregrine Falcon Camera - Nest Box",
-   "channel": "City of San Jose, CA",
-   "channel_url": "https://www.youtube.com/@CityOfSanJoseCalifornia",
-   "cid": "UCeDiMzJEUbPgaruDcXnD4Cg",
+  "h50yfB2iTxk": {
+   "title": "Tower Cam - FalconCam Project LIVE",
+   "channel": "FalconCam Project",
+   "channel_url": "https://www.youtube.com/@FalconCamProject",
+   "cid": "UCNMulUCdUibAMPnaR1e0kEw",
    "viewers": null,
    "via": "search: falcon cam live",
-   "first_seen": "2026-12-22"
+   "first_seen": "2026-12-01"
   },
   "fRZfmrpAAM0": {
    "title": "LIVE Peregrine Falcon Lookout  - Castle Rock | explore.org",
@@ -2315,14 +1955,41 @@
    "via": "search: falcon cam live",
    "first_seen": "2027-01-01"
   },
-  "1Y2QiyaA-hk": {
-   "title": "Peregrine Falcon outside",
-   "channel": "Peregrine Falcon",
-   "channel_url": "https://www.youtube.com/@peregrinefalcon5500",
-   "cid": "UCor6-gJCdJUgM98VG4BuFeg",
+  "4t2TxgM8YQs": {
+   "title": "Union County Falcon Cam",
+   "channel": "Conserve Wildlife Foundation of NJ",
+   "channel_url": "https://www.youtube.com/@ConserveWildlifeNJ",
+   "cid": "UCslB0gTL9xrmCOY44Ymheww",
+   "viewers": null,
+   "via": "search: falcon cam live",
+   "first_seen": "2026-10-14"
+  },
+  "D6w2o40z4qA": {
+   "title": "FALCON CAM- LIVE FROM STATLER BUFFALO! 🦅",
+   "channel": "Seneca One Buffalo",
+   "channel_url": "https://www.youtube.com/@SenecaOneBuffalo",
+   "cid": "UCwZYksdNOC5xwA7-sTHvVrw",
+   "viewers": null,
+   "via": "search: falcon cam live",
+   "first_seen": "2027-01-02"
+  },
+  "y2wUAK1yvQE": {
+   "title": "The Wakefield Peregrine Project - Live Spire Cam",
+   "channel": "Wakefield Peregrines",
+   "channel_url": "https://www.youtube.com/@wakefieldperegrines1614",
+   "cid": "UCpVaKjo5ISas-o6Hiy-HVMg",
    "viewers": null,
    "via": "search: falcon cam live",
    "first_seen": "2027-01-01"
+  },
+  "1_BdSTneH3s": {
+   "title": "LIVE Peregrine Falcons Nest - Chesapeake Conservancy - Boh and Barb | explore.org",
+   "channel": "Explore Osprey & Peregrine Falcon Cams",
+   "channel_url": "https://www.youtube.com/@ExploreOspreyandFalcons",
+   "cid": "UCv0In2Sw_YabIhMHHOoTSkA",
+   "viewers": null,
+   "via": "search: falcon cam live",
+   "first_seen": "2027-01-02"
   },
   "cjfdjdvpvwY": {
    "title": "Storchennest Frankenberg",
@@ -2332,6 +1999,15 @@
    "viewers": null,
    "via": "search: stork nest live cam",
    "first_seen": "2026-12-26"
+  },
+  "X5DgS8KxwvE": {
+   "title": "LIVE Storchennest Freilassing",
+   "channel": "Michael Rack, RSM Connect",
+   "channel_url": "https://www.youtube.com/@michaelrackrsmconnect6848",
+   "cid": "UCicXFpjm_WuqY2qktPDKZjA",
+   "viewers": null,
+   "via": "search: stork nest live cam",
+   "first_seen": "2026-10-21"
   },
   "ct9V3Lafos8": {
    "title": "Storchennest Pausin Schönwalde-Glien Havelland",
@@ -2351,29 +2027,11 @@
    "via": "search: stork nest live cam",
    "first_seen": "2027-01-01"
   },
-  "8DJyGfafYqw": {
-   "title": "EN DIRECTO 🔴 Madrigal de las Altas Torres  - Nido de cigüeña nº 1",
-   "channel": "SEOBirdLife DIRECTO2",
-   "channel_url": "https://www.youtube.com/@seobirdlifeDIRECTO2",
-   "cid": "UC5qVpOmBF-4orw2cld8oDtg",
-   "viewers": null,
-   "via": "search: stork nest live cam",
-   "first_seen": "2026-12-13"
-  },
-  "GZHyYzaKc6s": {
-   "title": "Storchennest-Hedeper",
-   "channel": "Martin Ernst",
-   "channel_url": "https://www.youtube.com/@mernst2533",
-   "cid": "UCzl3QJtZbvwEEd4FP_r7fxg",
-   "viewers": null,
-   "via": "search: stork nest live cam",
-   "first_seen": "2026-12-30"
-  },
-  "lr0r1bmVNvU": {
-   "title": "🔴 LIVE: Storchennest Fohrde - Nest 2 (Baumkamera / Totale) 🌳 2026 White Stork Cam",
-   "channel": "Storchennest Fohrde",
-   "channel_url": "https://www.youtube.com/@StorchennestFohrde",
-   "cid": "UC9T055oUE7fPyPOehVmhfbA",
+  "79vKd51GxpQ": {
+   "title": "Livestream von Storchennest Hamm",
+   "channel": "Storchennest Hamm",
+   "channel_url": "https://www.youtube.com/@Storchennest_Hamm",
+   "cid": "UCY7iw9z3QVvDBnTUEjEd6cw",
    "viewers": null,
    "via": "search: stork nest live cam",
    "first_seen": "2027-01-01"
@@ -2386,6 +2044,24 @@
    "viewers": null,
    "via": "search: hummingbird live cam",
    "first_seen": "2026-12-27"
+  },
+  "AkpYw1e-cyg": {
+   "title": "LIVE Hummingbird Cam 24/7 Wintering Hummingbirds of Louisiana Hummingbird Haven with Lona",
+   "channel": "Hummingbird Haven with Lona",
+   "channel_url": "https://www.youtube.com/@HummingbirdHavenwithLona",
+   "cid": "UC8vLqDTuTDABBepaW6_xgpA",
+   "viewers": null,
+   "via": "search: hummingbird live cam",
+   "first_seen": "2026-12-29"
+  },
+  "ThGtckZhldE": {
+   "title": "Live Bird Feeder Cam Germany 4K 60fps | Real Binaural 3D Sound | No AI",
+   "channel": "NatureTec",
+   "channel_url": "https://www.youtube.com/@NatureTec",
+   "cid": "UC-HQ-oPvL148RmDxpV4jzlQ",
+   "viewers": null,
+   "via": "search: hummingbird live cam",
+   "first_seen": "2026-12-16"
   },
   "Dj0Or22FUw4": {
    "title": "🔴 LIVE Hummingbird Feeder Cam 24/7 | Half Moon Bay, California",
@@ -2405,20 +2081,29 @@
    "via": "search: bird feeder live cam",
    "first_seen": "2026-12-30"
   },
-  "iUv_UgVKyAs": {
-   "title": "❄️ Heavy Snow Bird Feeder Cam 24/7 | Hungry Birds Everywhere!",
+  "ZmniSmZfcR4": {
+   "title": "🔴 Bird Feeder Cam 24/7 | Non-Stop Action | Cardinals, Blue Jays & More",
    "channel": "Nashville Bird Cam Extra",
    "channel_url": "https://www.youtube.com/@NashvilleBirdCamExtra",
    "cid": "UCdjfOjtgn3WNP7vdE-fJndw",
    "viewers": null,
    "via": "search: bird feeder live cam",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-10"
   },
-  "bI0NagMuv-w": {
-   "title": "LIVE 🔴 Bird Feeder Camera Scotland UK | 24/7 Garden Birds, Wildlife Cameras & Night Wildlife",
-   "channel": "Scottish Wildlife Garden",
-   "channel_url": "https://www.youtube.com/@ScottishWildlifeGarden",
-   "cid": "UCbk8aByq7psiAKx41MQTnzQ",
+  "BKn0Ivvwtec": {
+   "title": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding - Live Camera Streaming from Canada",
+   "channel": "Deer Streams",
+   "channel_url": "https://www.youtube.com/@DeerStreamsLive",
+   "cid": "UC-ywdvCNkkYdoIsKWLHCvog",
+   "viewers": null,
+   "via": "search: bird feeder live cam",
+   "first_seen": "2027-01-02"
+  },
+  "iUv_UgVKyAs": {
+   "title": "❄️ Heavy Snow Bird Feeder Cam 24/7 | Hungry Birds Everywhere!",
+   "channel": "Nashville Bird Cam Extra",
+   "channel_url": "https://www.youtube.com/@NashvilleBirdCamExtra",
+   "cid": "UCdjfOjtgn3WNP7vdE-fJndw",
    "viewers": null,
    "via": "search: bird feeder live cam",
    "first_seen": "2027-01-01"
@@ -2432,14 +2117,14 @@
    "via": "search: bird feeder live cam",
    "first_seen": "2026-10-28"
   },
-  "BJLZ0j5BPsk": {
-   "title": "LIVE Gray Seal Pupping Cam - Seal Island, Maine | explore.org",
-   "channel": "Explore Whale Walrus & Seal Cams",
-   "channel_url": "https://www.youtube.com/@ExploreWhalesWalrusesSeals",
-   "cid": "UC5RV1g0fRYXfrt75hqvohKw",
+  "-VfIE3__PR0": {
+   "title": "Sea Otter Habitat Live Cam",
+   "channel": "The Cincinnati Zoo & Botanical Garden",
+   "channel_url": "https://www.youtube.com/@cincinnatizoo",
+   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
    "viewers": null,
-   "via": "search: seal live cam",
-   "first_seen": "2026-12-10"
+   "via": "search: sea otter cam",
+   "first_seen": "2026-11-13"
   },
   "1zPPAq7jZDc": {
    "title": "Grey Seals – LIVE from the heart of the National Trust Blakeney Point seal colony in 2026",
@@ -2450,6 +2135,15 @@
    "via": "search: seal live cam",
    "first_seen": "2026-11-13"
   },
+  "sseZ9QPyG4E": {
+   "title": "LIVE Gray Seal Cam: Spine Tower View | explore.org",
+   "channel": "Explore Whale Walrus & Seal Cams",
+   "channel_url": "https://www.youtube.com/@ExploreWhalesWalrusesSeals",
+   "cid": "UC5RV1g0fRYXfrt75hqvohKw",
+   "viewers": null,
+   "via": "search: seal live cam",
+   "first_seen": "2026-12-10"
+  },
   "DFO1bS546Z0": {
    "title": "Hawaiian Monk Seal Habitat Mauka",
    "channel": "Waikiki Aquarium",
@@ -2459,6 +2153,15 @@
    "via": "search: seal live cam",
    "first_seen": "2026-12-09"
   },
+  "q9WGpr0yX8Y": {
+   "title": "SealCam Live",
+   "channel": "Teetormaja",
+   "channel_url": "https://www.youtube.com/@Teetormajaoy",
+   "cid": "UCFjD6G5tHk-kfrKhL_aEsmA",
+   "viewers": null,
+   "via": "search: seal live cam",
+   "first_seen": "2027-01-02"
+  },
   "EmtsXnYXyVM": {
    "title": "オホーツクとっかりセンター ライブ配信",
    "channel": "紋別アザラシシーパラダイス",
@@ -2467,6 +2170,15 @@
    "viewers": null,
    "via": "search: seal live cam",
    "first_seen": "2026-11-21"
+  },
+  "6WRsoxYDOC0": {
+   "title": "City of Valdez, Alaska Live Stream Cameras",
+   "channel": "City of Valdez, Alaska",
+   "channel_url": "https://www.youtube.com/@CityofValdezAlaska",
+   "cid": "UCDdKMhG5rebdT_PmpTdAm2w",
+   "viewers": null,
+   "via": "search: wolf live cam",
+   "first_seen": "2027-01-01"
   },
   "qi0mY6zVQnY": {
    "title": "Live Cam in The Lower Keys",
@@ -2486,6 +2198,15 @@
    "via": "search: wolf live cam",
    "first_seen": "2027-01-01"
   },
+  "jRyAwGkvQec": {
+   "title": "GaiaZOO - Meekijken in het gorillaverblijf",
+   "channel": "GaiaZOO",
+   "channel_url": "https://www.youtube.com/@GaiaZOO",
+   "cid": "UCei4MfZb21Wgiq9XQGgvkxw",
+   "viewers": null,
+   "via": "search: gorilla live cam",
+   "first_seen": "2026-10-21"
+  },
   "QhahoVG0BfI": {
    "title": "🔴 24/7 LIVE: Orangutan Jungle School | Love Nature",
    "channel": "Love Nature",
@@ -2495,15 +2216,6 @@
    "via": "search: gorilla live cam",
    "first_seen": "2026-10-24"
   },
-  "K50V9Vw9OfA": {
-   "title": "🔴 24/7 LIVE: Explore Africa's Epic Wildlife & Wildest Animals | Nature Documentaries | STREAM 🔴",
-   "channel": "Ultimate Nature Documentaries",
-   "channel_url": "https://www.youtube.com/@UltimateNatureDocs",
-   "cid": "UCSmi9AQVgpfy-iP8omwd7vA",
-   "viewers": null,
-   "via": "search: gorilla live cam",
-   "first_seen": "2026-12-27"
-  },
   "K0-TnqEkxGk": {
    "title": "Sanibel Gopher Tortoise Live Stream - Dolly's Burrow Cam",
    "channel": "SCCFSanibelCaptiva",
@@ -2512,6 +2224,15 @@
    "viewers": null,
    "via": "search: gorilla live cam",
    "first_seen": "2026-12-24"
+  },
+  "K50V9Vw9OfA": {
+   "title": "🔴 24/7 LIVE: Explore Africa's Epic Wildlife & Wildest Animals | Nature Documentaries | STREAM 🔴",
+   "channel": "Ultimate Nature Documentaries",
+   "channel_url": "https://www.youtube.com/@UltimateNatureDocs",
+   "cid": "UCSmi9AQVgpfy-iP8omwd7vA",
+   "viewers": null,
+   "via": "search: gorilla live cam",
+   "first_seen": "2026-12-27"
   },
   "ZgxcUqfDxw4": {
    "title": "GaiaZOO Wallaby Watch - Kijk mee in het binnenverblijf van de geelvoet rotswallaby",
@@ -2531,32 +2252,41 @@
    "via": "search: gorilla live cam",
    "first_seen": "2026-11-06"
   },
-  "QJe1tGI1EZc": {
-   "title": "Elephant Pan, Botswana | Live Wildlife Camera",
+  "T470ME3hw1c": {
+   "title": "Elephant Trek Live Cam",
+   "channel": "The Cincinnati Zoo & Botanical Garden",
+   "channel_url": "https://www.youtube.com/@cincinnatizoo",
+   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
+   "viewers": null,
+   "via": "search: elephant live cam",
+   "first_seen": "2026-12-13"
+  },
+  "EbdnE0I_Aoo": {
+   "title": "Live Wildlife Camera at Nimali Tarangire | Private Conservancy, Tanzania",
    "channel": "Africam",
    "channel_url": "https://www.youtube.com/@Africamvideos",
    "cid": "UCuoNAKa3P0QR1Lw9QdpmoVg",
    "viewers": null,
    "via": "search: elephant live cam",
-   "first_seen": "2026-10-22"
+   "first_seen": "2026-10-15"
   },
-  "jH3e5w4BWGA": {
-   "title": "LIVE from the Zambezi River | Tembo Plains Safari Cam",
-   "channel": "Africam",
-   "channel_url": "https://www.youtube.com/@Africamvideos",
-   "cid": "UCuoNAKa3P0QR1Lw9QdpmoVg",
+  "JOMP7iuVvRk": {
+   "title": "EarthCam Live:  Giraffe Paddock  Cam - Greenville, SC",
+   "channel": "EarthCam",
+   "channel_url": "https://www.youtube.com/@earthcam",
+   "cid": "UC6qrG3W8SMK0jior2olka3g",
    "viewers": null,
-   "via": "search: elephant live cam",
-   "first_seen": "2026-12-30"
+   "via": "search: giraffe live cam",
+   "first_seen": "2026-11-28"
   },
-  "dXKCmOEq3ns": {
-   "title": "Jasmine the Tiger Cam at Turpentine Creek powered by EXPLORE.org",
-   "channel": "Explore Tiger & Kitten Cams",
-   "channel_url": "https://www.youtube.com/@ExploreCatsLionsTigers",
-   "cid": "UC6B91hbZkdiDjWdu00QCcew",
+  "Sr_quFooKEs": {
+   "title": "Hippo Cove Front Live Cam",
+   "channel": "The Cincinnati Zoo & Botanical Garden",
+   "channel_url": "https://www.youtube.com/@cincinnatizoo",
+   "cid": "UCE3VoxyYmyQCReOXk2ogsVg",
    "viewers": null,
-   "via": "search: tiger live cam",
-   "first_seen": "2026-10-20"
+   "via": "search: giraffe live cam",
+   "first_seen": "2026-11-17"
   },
   "XsATqwXs9eU": {
    "title": "Live dieren kijken | Tijgercam 1 | DierenPark Amersfoort",
@@ -2567,6 +2297,15 @@
    "via": "search: tiger live cam",
    "first_seen": "2026-10-21"
   },
+  "viULePW19AE": {
+   "title": "🔴 LIVE: Nashville Live Cam • Lower Broadway (With Sound)",
+   "channel": "On Broadway (Nashville, Tennessee)",
+   "channel_url": "https://www.youtube.com/@OnBroadwayTN",
+   "cid": "UCWowQG7UH7CL50ihuJP_J1w",
+   "viewers": null,
+   "via": "search: tiger live cam",
+   "first_seen": "2027-01-02"
+  },
   "gXKuUyKt8mc": {
    "title": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)",
    "channel": "USGS",
@@ -2575,6 +2314,24 @@
    "viewers": null,
    "via": "search: koala live cam",
    "first_seen": "2026-10-21"
+  },
+  "DLIW0UiW6GY": {
+   "title": "Australian Wildlife Cam Live",
+   "channel": "Australian Wildlife Cam Live",
+   "channel_url": "https://www.youtube.com/@AustralianWildlifeCamLive",
+   "cid": "UC2fT5OsZ71PBA-jdq68DyWQ",
+   "viewers": null,
+   "via": "search: koala live cam",
+   "first_seen": "2027-01-02"
+  },
+  "5QpMfUb51I0": {
+   "title": "🔴 Nordpol Live: Webcams aus der Weihnachtswerkstatt",
+   "channel": "Timi zeigt den Nordpol",
+   "channel_url": "https://www.youtube.com/@nordpollive",
+   "cid": "UCnuOdelckz9Wm-X5STjedmQ",
+   "viewers": null,
+   "via": "search: koala live cam",
+   "first_seen": "2027-01-02"
   },
   "gOKP3Ca2Qes": {
    "title": "🔴 LIVE | Denver Parade of Lights 2026 🎄 Magical Christmas Floats & Spectacular Holiday Lights",
@@ -2612,6 +2369,15 @@
    "via": "search: explore.org live cam",
    "first_seen": "2026-12-18"
   },
+  "uLgdUiT9WZQ": {
+   "title": "LIVE Dumpling Mountain - Katmai National Park, Alaska Camera | explore.org",
+   "channel": "Explore Northern Lights & Nature Meditation Cams",
+   "channel_url": "https://www.youtube.com/@ExploreZenDen",
+   "cid": "UCUtGnX65osNPQ98Y3-SSgpg",
+   "viewers": null,
+   "via": "search: explore.org live cam",
+   "first_seen": "2026-10-14"
+  },
   "x0CloLdk44g": {
    "title": "LIVE Muttville Wagcam From a Dog's View | explore.org",
    "channel": "Explore Dogs",
@@ -2621,14 +2387,23 @@
    "via": "search: explore.org live cam",
    "first_seen": "2026-12-19"
   },
-  "h8h8tFnpLj4": {
-   "title": "LIVE Bison Cam: Watering Hole – Grasslands National Park | explore.org",
-   "channel": "Explore Wolf & Bison Cams: North American Wildlife",
-   "channel_url": "https://www.youtube.com/@ExploreWolvesandBison",
-   "cid": "UC1qe_x9mYx1bkMC5uVlZDLQ",
+  "ngoZMdZ_jeA": {
+   "title": "Live  Kings River Eagle Cam | Explore.org",
+   "channel": "Explore Eagle Nest Cams",
+   "channel_url": "https://www.youtube.com/@ExploreBirds",
+   "cid": "UC8NnosPOvXnm0O1u5YnLQiw",
    "viewers": null,
    "via": "search: explore.org live cam",
-   "first_seen": "2026-11-24"
+   "first_seen": "2026-11-09"
+  },
+  "kiud1FX_zOY": {
+   "title": "The Cliffside Penguin Village　崖上のペンギン村LIVE 12/28 小諸市動物園",
+   "channel": "KOMORO ZOO 小諸市動物園　長野県小諸市",
+   "channel_url": "https://www.youtube.com/@KOMOROZOO",
+   "cid": "UCRs28y8_qHheJ_yPjZ37e-g",
+   "viewers": null,
+   "via": "search: 動物園 ライブカメラ",
+   "first_seen": "2026-12-28"
   },
   "foyQgxYsdRU": {
    "title": "ムササビLIVE",
@@ -2639,15 +2414,6 @@
    "via": "search: 動物園 ライブカメラ",
    "first_seen": "2026-10-21"
   },
-  "ovnTf5VNDu0": {
-   "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（横角度）",
-   "channel": "アドベンチャーワールド公式",
-   "channel_url": "https://www.youtube.com/@adventureworld_official",
-   "cid": "UCVEmpbL5VzfXsULPFeRsj4Q",
-   "viewers": null,
-   "via": "search: 動物園 ライブカメラ",
-   "first_seen": "2026-12-29"
-  },
   "0a5nXZoW18U": {
    "title": "cvnサル山ライブカメラ のライブ配信",
    "channel": "cvn サル山ライブカメラ",
@@ -2657,23 +2423,14 @@
    "via": "search: 動物園 ライブカメラ",
    "first_seen": "2026-12-28"
   },
-  "831QJ5DMU3M": {
-   "title": "cvnペンギンの丘ライブカメラ のライブ配信",
-   "channel": "cvn ペンギンライブカメラ",
-   "channel_url": "https://www.youtube.com/@cvn%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9",
-   "cid": "UCfLSbr8eONUgh3GmCv4QJPQ",
+  "ovnTf5VNDu0": {
+   "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（横角度）",
+   "channel": "アドベンチャーワールド公式",
+   "channel_url": "https://www.youtube.com/@adventureworld_official",
+   "cid": "UCVEmpbL5VzfXsULPFeRsj4Q",
    "viewers": null,
    "via": "search: 動物園 ライブカメラ",
-   "first_seen": "2026-12-26"
-  },
-  "HwX9gI-t8Rs": {
-   "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
-   "channel": "【公式】熊本市動植物園 ライブカメラチャンネル",
-   "channel_url": "https://www.youtube.com/@kumamoto_doushokubutsuen_live",
-   "cid": "UC5-6c7v9yFTZ4yOl_E8LBxQ",
-   "viewers": null,
-   "via": "search: 動物園 ライブカメラ",
-   "first_seen": "2027-01-01"
+   "first_seen": "2026-12-29"
   },
   "Q-R8BTtlWSY": {
    "title": "奥多摩 夜の動物観察ライブ（9/24~）",
@@ -2684,50 +2441,59 @@
    "via": "search: 動物園 ライブカメラ",
    "first_seen": "2027-01-01"
   },
-  "g20xW-Z6DQQ": {
-   "title": "加茂水族館　混雑状況ライブカメラ",
-   "channel": "東北エプソンアクアリウムかもすい(加茂水族館)公式チャンネル",
-   "channel_url": "https://www.youtube.com/@JELLYFISHAQ",
-   "cid": "UCBaecD-r5iwKiqkMngdPN4w",
+  "Mpc-HgVk3XE": {
+   "title": "日本の歴史公園100選　西山公園（福井県鯖江市）",
+   "channel": "さばスタLIVE",
+   "channel_url": "https://www.youtube.com/@live9487",
+   "cid": "UCbxNvUOvm_SA8YTYTdpBE9g",
    "viewers": null,
-   "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2026-12-30"
+   "via": "search: 動物園 ライブカメラ",
+   "first_seen": "2027-01-02"
   },
-  "V6muNB5biYE": {
-   "title": "【LIVE】松江・宍道湖ライブカメラ",
-   "channel": "1ちゃん!日本海テレビ",
-   "channel_url": "https://www.youtube.com/@NKT1CHANNEL",
-   "cid": "UCuE_--BXc0J7gIAtA_t4NnQ",
+  "831QJ5DMU3M": {
+   "title": "cvnペンギンの丘ライブカメラ のライブ配信",
+   "channel": "cvn ペンギンライブカメラ",
+   "channel_url": "https://www.youtube.com/@cvn%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%96%E3%82%AB%E3%83%A1%E3%83%A9",
+   "cid": "UCfLSbr8eONUgh3GmCv4QJPQ",
+   "viewers": null,
+   "via": "search: 動物園 ライブカメラ",
+   "first_seen": "2026-12-26"
+  },
+  "zZLnDd5iO2g": {
+   "title": "大人猫の部屋2階Live@笑にゃんこ王国(秩父) [Cat live]",
+   "channel": "笑にゃんこ王国チャンネル",
+   "channel_url": "https://www.youtube.com/@%E7%AC%91%E3%81%AB%E3%82%83%E3%82%93%E3%81%93%E7%8E%8B%E5%9B%BD%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB",
+   "cid": "UCwSNIL0FG4ucGM3AUW3tV0w",
+   "viewers": null,
+   "via": "search: 動物園 ライブカメラ",
+   "first_seen": "2027-01-02"
+  },
+  "gtceN_4MZmw": {
+   "title": "【LIVE】アメリカマナティー《休館中の新屋島水族館より臨時配信中》NEWYASHIMAAQUARIUM　AMERICAN MANATEE　LIVE CAMERA",
+   "channel": "TSCテレビせとうち",
+   "channel_url": "https://www.youtube.com/@tsc2048",
+   "cid": "UCAzaZfwgfjYVRGn4S60xM6Q",
    "viewers": null,
    "via": "search: 水族館 ライブカメラ",
    "first_seen": "2027-01-01"
   },
-  "ihLs7YihtSM": {
-   "title": "【LIVE】宮島ライブカメラ/Miyajima live camera",
-   "channel": "【公式】HOME広島ニュース",
-   "channel_url": "https://www.youtube.com/@home-news",
-   "cid": "UCRnFGOp_mjaCYEhMzsE2iHA",
+  "fk-BotAOpzI": {
+   "title": "湘南 鵠沼〜新江ノ島水族館前　ライブ配信",
+   "channel": "NAMIARUMOVIE",
+   "channel_url": "https://www.youtube.com/@NAMIARUMOVIE",
+   "cid": "UCV3arNLjYmBubfETmAAzS4w",
    "viewers": null,
    "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
-  "FMGBBjFh6_w": {
-   "title": "看板猫おもち部屋・猫が暮らす癒しの温泉旅館ライブ配信中  Cat Live Stream H.VIEW cam",
-   "channel": "にゃんたまチャンネル♪",
-   "channel_url": "https://www.youtube.com/@%E3%81%AB%E3%82%83%E3%82%93%E3%81%9F%E3%81%BE%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB",
-   "cid": "UCzsSKT7ckGdgyJ2_2wf2fyw",
+  "5ZIw5x5jnQg": {
+   "title": "🔴 【4K Live】沖縄ライブカメラ cafe CAHAYA BULAN OKINAWA JAPAN(本部町備瀬 )",
+   "channel": "CAHAYA BULAN",
+   "channel_url": "https://www.youtube.com/@CAHAYABULANchannel",
+   "cid": "UC-NuZ8QbpIIDK8ZhzsOyEpQ",
    "viewers": null,
    "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2026-12-31"
-  },
-  "NTpwTAImNfU": {
-   "title": "加茂水族館　道路状況ライブカメラ１",
-   "channel": "東北エプソンアクアリウムかもすい(加茂水族館)公式チャンネル",
-   "channel_url": "https://www.youtube.com/@JELLYFISHAQ",
-   "cid": "UCBaecD-r5iwKiqkMngdPN4w",
-   "viewers": null,
-   "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
   },
   "NiMrKwaXanU": {
    "title": "加茂水族館　道路状況ライブカメラ３",
@@ -2747,24 +2513,6 @@
    "via": "search: 水族館 ライブカメラ",
    "first_seen": "2026-12-30"
   },
-  "VOix1wTjheQ": {
-   "title": "鎌倉 若宮大路 段葛ライブカメラ「置石fm. 」 Japan Kamakura Live Camera okiishi-fm  🌸🌿⛩  #鎌倉 #お天気 #道路状況 #JapanTourism",
-   "channel": "置石fm. 鎌倉ライブカメラ",
-   "channel_url": "https://www.youtube.com/@okiishi-fm",
-   "cid": "UCb3sHyV4iH4bGP_YCVzq0xA",
-   "viewers": null,
-   "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2027-01-01"
-  },
-  "Pk8Q-69MWSU": {
-   "title": "ライブカメラ：嚴島神社入口",
-   "channel": "【公式】宮島観光協会",
-   "channel_url": "https://www.youtube.com/@%E5%85%AC%E5%BC%8F%E5%AE%AE%E5%B3%B6%E8%A6%B3%E5%85%89%E5%8D%94%E4%BC%9A",
-   "cid": "UC73QFSdUY5fMNZtgnhBjlRg",
-   "viewers": null,
-   "via": "search: 水族館 ライブカメラ",
-   "first_seen": "2026-12-31"
-  },
   "ywXRfMLuw78": {
    "title": "【🔴江の島ライブカメラ2】🏖江の島ズーム ：Enoshima LiveCamera 24Hours：🎥by HviewCam",
    "channel": "FlyingSuika",
@@ -2773,6 +2521,60 @@
    "viewers": null,
    "via": "search: 水族館 ライブカメラ",
    "first_seen": "2027-01-01"
+  },
+  "FMGBBjFh6_w": {
+   "title": "看板猫おもち部屋・猫が暮らす癒しの温泉旅館ライブ配信中  Cat Live Stream H.VIEW cam",
+   "channel": "にゃんたまチャンネル♪",
+   "channel_url": "https://www.youtube.com/@%E3%81%AB%E3%82%83%E3%82%93%E3%81%9F%E3%81%BE%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB",
+   "cid": "UCzsSKT7ckGdgyJ2_2wf2fyw",
+   "viewers": null,
+   "via": "search: 水族館 ライブカメラ",
+   "first_seen": "2026-12-31"
+  },
+  "1QqSf2CNuZw": {
+   "title": "鶴岡市加茂ライブカメラ",
+   "channel": "鶴岡市加茂地区自治振興会",
+   "channel_url": "https://www.youtube.com/@%E9%B6%B4%E5%B2%A1%E5%B8%82%E5%8A%A0%E8%8C%82%E5%9C%B0%E5%8C%BA%E8%87%AA%E6%B2%BB%E6%8C%AF",
+   "cid": "UCGF9FhulXU6JbVDjaqsYJiA",
+   "viewers": null,
+   "via": "search: 水族館 ライブカメラ",
+   "first_seen": "2027-01-02"
+  },
+  "k4M_fmPptxQ": {
+   "title": "ライブカメラ 北海道(ＳＴＶ札幌テレビ放送)/LiveCamera Hokkaido Japan",
+   "channel": "STV札幌テレビ放送 公式",
+   "channel_url": "https://www.youtube.com/@STVhokkaido",
+   "cid": "UCGrZAL2OKyKHj5flMIVU72A",
+   "viewers": null,
+   "via": "search: 水族館 ライブカメラ",
+   "first_seen": "2027-01-02"
+  },
+  "gFRtAAmiFbE": {
+   "title": "【 LIVE 】 東京 新宿 歌舞伎町 ライブ ２ / 『 Kabukicho Live Channel II 』",
+   "channel": "歌舞伎町 ライブ ちゃんねる 2『 Kabukicho Live Channel II 』",
+   "channel_url": "https://www.youtube.com/@kabukicho-2",
+   "cid": "UCBFDJXGCOdMjVtg2AnReoXA",
+   "viewers": null,
+   "via": "search: 水族館 ライブカメラ",
+   "first_seen": "2027-01-02"
+  },
+  "N2wG2vub7mg": {
+   "title": "Mars the Baby Hippo Live Cam",
+   "channel": "Tanganyika Wildlife Park",
+   "channel_url": "https://www.youtube.com/@TanganyikaWildlifePark",
+   "cid": "UC3UnW1hkT_3J-rDsjMdgsLg",
+   "viewers": null,
+   "via": "search: 动物园 直播",
+   "first_seen": "2026-12-15"
+  },
+  "Qp2BQr6BaPk": {
+   "title": "🔴 LIVE: Surviving Animal Rivalries | Animal Fight Night Livestream | Nat Geo Animals",
+   "channel": "Nat Geo Animals",
+   "channel_url": "https://www.youtube.com/@NatGeoAnimals",
+   "cid": "UCDPk9MG2RexnOMGTD-YnSnA",
+   "viewers": null,
+   "via": "search: 动物园 直播",
+   "first_seen": "2027-01-02"
   },
   "a0GU3TQvcD8": {
    "title": "Trevor-Lovejoy Zoo Otters LIVE",
@@ -2801,14 +2603,23 @@
    "via": "search: Tierpark live",
    "first_seen": "2027-01-01"
   },
-  "rV8lzG4Kvoc": {
-   "title": "Storchennest Hilbeck 1",
-   "channel": "Storchennest Hilbeck",
-   "channel_url": "https://www.youtube.com/@StorchennestHilbeck",
-   "cid": "UC3dJhe4yqlSt6mg3NDgY_4Q",
+  "LtMnAQlb_m4": {
+   "title": "Live-Webcam: Storchennest Zusmarshausen",
+   "channel": "Schwarzbräu Zusmarshausen",
+   "channel_url": "https://www.youtube.com/@schwarzbrauzusmarshausen7792",
+   "cid": "UC7UtlrfYwm0I4VB14-R_Jqw",
    "viewers": null,
    "via": "search: Storchennest live",
-   "first_seen": "2027-01-01"
+   "first_seen": "2027-01-02"
+  },
+  "5WCA0qeCaKE": {
+   "title": "Storchenpark in Wyk auf Föhr",
+   "channel": "Harald Bickel",
+   "channel_url": "https://www.youtube.com/@HaraldBickel",
+   "cid": "UCQfR2_77Mw2_VsHxpwYuATg",
+   "viewers": null,
+   "via": "search: Storchennest live",
+   "first_seen": "2027-01-02"
   },
   "LVl9TqP6hW8": {
    "title": "Live dieren kijken | Tijgercam 2 | DierenPark Amersfoort",
@@ -2819,14 +2630,14 @@
    "via": "search: dierentuin live",
    "first_seen": "2026-10-21"
   },
-  "PTQAOImE6AA": {
-   "title": "Uilencam | Kijk live mee met de kerkuil op de Kwetterterp | DierenPark Amersfoort",
-   "channel": "DierenPark Amersfoort",
-   "channel_url": "https://www.youtube.com/@dpamersfoort",
-   "cid": "UCo8xAfuSYDfSY5OTLx6euaA",
+  "YQcNDAs0IT8": {
+   "title": "🦁 Pretlettertjes Dierentuin: Alle dieren op een rij! Eerste Woordjes voor Peuters",
+   "channel": "Pretlettertjes",
+   "channel_url": "https://www.youtube.com/@Pretlettertjes",
+   "cid": "UCEAE-iM9NxWZHrXj51nnU1w",
    "viewers": null,
    "via": "search: dierentuin live",
-   "first_seen": "2026-11-01"
+   "first_seen": "2026-10-21"
   },
   "aeN0kuZ3bn0": {
    "title": "🔥 Fireplace NO ADS (Live 24/7). Cozy Fireplace 4K Ultra HD",
@@ -2837,32 +2648,23 @@
    "via": "search: dierentuin live",
    "first_seen": "2026-11-21"
   },
-  "YQcNDAs0IT8": {
-   "title": "🦁 Pretlettertjes Dierentuin: Alle dieren op een rij! Eerste Woordjes voor Peuters",
-   "channel": "Pretlettertjes",
-   "channel_url": "https://www.youtube.com/@Pretlettertjes",
-   "cid": "UCEAE-iM9NxWZHrXj51nnU1w",
+  "PTQAOImE6AA": {
+   "title": "Uilencam | Kijk live mee met de kerkuil op de Kwetterterp | DierenPark Amersfoort",
+   "channel": "DierenPark Amersfoort",
+   "channel_url": "https://www.youtube.com/@dpamersfoort",
+   "cid": "UCo8xAfuSYDfSY5OTLx6euaA",
    "viewers": null,
    "via": "search: dierentuin live",
-   "first_seen": "2026-10-21"
+   "first_seen": "2026-11-01"
   },
-  "qCborC4KpSQ": {
-   "title": "🌈 Teletubbies LIVE Nederlands | Samen Leren, Spelen en Zingen met de Teletubbies! | 24/7",
-   "channel": "Teletubbies Nederlands - WildBrain",
-   "channel_url": "https://www.youtube.com/@TeletubbiesNederlands",
-   "cid": "UCWPprpSRxT3Oz00d89v57XA",
+  "QaG5w8dwXNQ": {
+   "title": "Diana and Roma feed the animals at the Emirates Park Zoo - Best Adventures with Diana and Roma",
+   "channel": "Diana and Roma GB",
+   "channel_url": "https://www.youtube.com/@DianaAndRomaGB",
+   "cid": "UCb42wPpq3s1cs90H6BqEitQ",
    "viewers": null,
    "via": "search: dierentuin live",
-   "first_seen": "2026-12-31"
-  },
-  "7hKbyXxWT2k": {
-   "title": "Africam Boteti River Zebra Migration powered by EXPLORE.org",
-   "channel": "Explore Africa",
-   "channel_url": "https://www.youtube.com/@ExploreAfrica",
-   "cid": "UCiGOIXjFqy5_mUNxQNOMfHw",
-   "viewers": null,
-   "via": "search: зоопарк онлайн камера",
-   "first_seen": "2026-11-25"
+   "first_seen": "2027-01-02"
   }
  },
  "rejected": []
